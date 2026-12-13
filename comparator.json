@@ -8,5 +8,11 @@
     "ThreeVectorRademacher.rademacher_max_three_n2_exact",
     "ThreeVectorRademacher.strict_necessity_unit_ball",
     "ThreeVectorRademacher.non_rademacher_symmetric_obstruction"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
   ]
 }
