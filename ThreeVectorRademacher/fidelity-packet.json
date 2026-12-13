@@ -1,0 +1,184 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "ThreeVectorRademacher.IsUnitBall",
+      "type": "{n : ℕ} → (Fin n → ℝ) → Prop",
+      "value": "fun {n : ℕ} (v : Fin n → ℝ) => ∑ i : Fin n, v i ^ 2 ≤ 1"
+    },
+    {
+      "kind": "def",
+      "name": "ThreeVectorRademacher.radHinge",
+      "type": "{n : ℕ} → (Fin n → ℝ) → ℝ",
+      "value": "fun {n : ℕ} (v : Fin n → ℝ) =>\n  1 / 2 ^ n * ∑ ε : Fin n → Bool, max (∑ i : Fin n, ThreeVectorRademacher.sign (ε i) * v i - (2 - √2)) 0"
+    },
+    {
+      "equations": [
+        {
+          "name": "ThreeVectorRademacher.radMaxThree.eq_1",
+          "statement": "∀ {n : ℕ} (v₁ v₂ v₃ : Fin n → ℝ), ThreeVectorRademacher.radMaxThree v₁ v₂ v₃ = 1 / 2 ^ n * ∑ ε : Fin n → Bool, max (max (∑ i : Fin n, ThreeVectorRademacher.sign (ε i) * v₁ i) (∑ i : Fin n, ThreeVectorRademacher.sign (ε i) * v₂ i)) (∑ i : Fin n, ThreeVectorRademacher.sign (ε i) * v₃ i)"
+        }
+      ],
+      "kind": "def",
+      "name": "ThreeVectorRademacher.radMaxThree",
+      "type": "{n : ℕ} → (Fin n → ℝ) → (Fin n → ℝ) → (Fin n → ℝ) → ℝ",
+      "value": "fun {n : ℕ} (v₁ v₂ v₃ : Fin n → ℝ) =>\n  1 / 2 ^ n *\n    ∑ ε : Fin n → Bool,\n      max\n        (max (∑ i : Fin n, ThreeVectorRademacher.sign (ε i) * v₁ i)\n          (∑ i : Fin n, ThreeVectorRademacher.sign (ε i) * v₂ i))\n        (∑ i : Fin n, ThreeVectorRademacher.sign (ε i) * v₃ i)"
+    },
+    {
+      "kind": "def",
+      "name": "ThreeVectorRademacher.sign",
+      "type": "Bool → ℝ",
+      "value": "fun (b : Bool) => if b = true then 1 else -1"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "ThreeVectorRademacher.non_rademacher_symmetric_obstruction",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ThreeVectorRademacher.non_rademacher_symmetric_obstruction",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "ThreeVectorRademacher.radHinge",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ThreeVectorRademacher.radHinge",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "ThreeVectorRademacher.radMaxThree",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ThreeVectorRademacher.rademacher_hinge_le",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ThreeVectorRademacher.rademacher_hinge_le",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "ThreeVectorRademacher.rademacher_max_three_le",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ThreeVectorRademacher.rademacher_max_three_le",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "ThreeVectorRademacher.rademacher_max_three_n2_exact",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ThreeVectorRademacher.rademacher_max_three_n2_exact",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "ThreeVectorRademacher.rademacher_max_three_sharp_all_n",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ThreeVectorRademacher.rademacher_max_three_sharp_all_n",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "ThreeVectorRademacher.strict_necessity_unit_ball",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ThreeVectorRademacher.strict_necessity_unit_ball",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "ThreeVectorRademacher.non_rademacher_symmetric_obstruction",
+      "statement": "∃ (Z : Fin 6 → Fin 3 → ℝ), (∀ (j : Fin 3), 1 / 6 * ∑ ω : Fin 6, Z ω j = 0) ∧ (∀ (j : Fin 3), 1 / 6 * ∑ ω : Fin 6, Z ω j ^ 2 = 1) ∧ 1 / 6 * ∑ ω : Fin 6, max (max (Z ω 0) (Z ω 1)) (Z ω 2) = √(3 / 2) ∧ (1 + √2) / 2 < √(3 / 2)",
+      "statement_sha256": "fdae5b77f2b5758a5e38be1a5e02091e61dd290e569623cb7f0284a9858440ed"
+    },
+    {
+      "name": "ThreeVectorRademacher.rademacher_hinge_le",
+      "statement": "∀ (n : ℕ) (v : Fin n → ℝ), ThreeVectorRademacher.IsUnitBall v → ThreeVectorRademacher.radHinge v ≤ (√2 - 1) / 2",
+      "statement_sha256": "c8d6752be7ccfe83cb9f5099961ee1014f1aecfe951a8c0764d601d03709ae0c"
+    },
+    {
+      "name": "ThreeVectorRademacher.rademacher_max_three_le",
+      "statement": "∀ (n : ℕ), 1 ≤ n → ∀ (v₁ v₂ v₃ : Fin n → ℝ), ThreeVectorRademacher.IsUnitBall v₁ → ThreeVectorRademacher.IsUnitBall v₂ → ThreeVectorRademacher.IsUnitBall v₃ → ThreeVectorRademacher.radMaxThree v₁ v₂ v₃ ≤ (1 + √2) / 2",
+      "statement_sha256": "3fc3816d40e7cefcc8ddbfc86914b1b92206c4a9e1f5ab39acb67955e7489221"
+    },
+    {
+      "name": "ThreeVectorRademacher.rademacher_max_three_n2_exact",
+      "statement": "∀ (v₁ v₂ v₃ : Fin 2 → ℝ), ThreeVectorRademacher.IsUnitBall v₁ → ThreeVectorRademacher.IsUnitBall v₂ → ThreeVectorRademacher.IsUnitBall v₃ → ThreeVectorRademacher.radMaxThree v₁ v₂ v₃ ≤ (1 + √2) / 2",
+      "statement_sha256": "19e8e2bc13e3eb446b7a7c6ee333fa45392dc749477ba1eacf5036406d6e5ecd"
+    },
+    {
+      "name": "ThreeVectorRademacher.rademacher_max_three_sharp_all_n",
+      "statement": "∀ (n : ℕ), 2 ≤ n → ∃ (v₁ : Fin n → ℝ) (v₂ : Fin n → ℝ) (v₃ : Fin n → ℝ), ThreeVectorRademacher.IsUnitBall v₁ ∧ ThreeVectorRademacher.IsUnitBall v₂ ∧ ThreeVectorRademacher.IsUnitBall v₃ ∧ ThreeVectorRademacher.radMaxThree v₁ v₂ v₃ = (1 + √2) / 2",
+      "statement_sha256": "540122e1b8cbe58594b0c63dbc3bb312a8e32a2c7178c34ab37a674d24ed604b"
+    },
+    {
+      "name": "ThreeVectorRademacher.strict_necessity_unit_ball",
+      "statement": "∀ (n : ℕ), 1 ≤ n → ∀ (R : ℝ), (1 + √2) / 2 < R → ∃ (v₁ : Fin n → ℝ) (v₂ : Fin n → ℝ) (v₃ : Fin n → ℝ), ∑ i : Fin n, v₁ i ^ 2 = R ^ 2 ∧ ∑ i : Fin n, v₂ i ^ 2 = R ^ 2 ∧ ∑ i : Fin n, v₃ i ^ 2 = 0 ∧ (1 + √2) / 2 < ThreeVectorRademacher.radMaxThree v₁ v₂ v₃",
+      "statement_sha256": "e0f5b5abc2bcb007d68691fff6f46b83a94a186e5ca8cbacc94ec66e62638388"
+    }
+  ]
+}

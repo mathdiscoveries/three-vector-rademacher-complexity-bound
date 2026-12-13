@@ -1,0 +1,198 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Sharp (1 + sqrt(2))/2 Three-Vector Finite-Class Rademacher Complexity Bound"
+  description: >-
+    This Lean 4 + Mathlib formalization proves 6 theorems unconditionally in pure
+    kernel: for every n >= 1 and every three vectors v_1, v_2, v_3 in the closed
+    Euclidean unit ball of R^n, the finite-class Rademacher complexity
+    E_eps[max(<eps, v_1>, <eps, v_2>, <eps, v_3>)] is at most (1 + sqrt(2)) / 2;
+    the sharp single-vector shifted-hinge theorem E_eps[(<eps, v> - (2 - sqrt(2)))_+]
+    <= (sqrt(2) - 1) / 2 on the closed unit ball; universal exact attainment
+    (1 + sqrt(2)) / 2 for every n >= 2; a direct n = 2 proof; failure of the
+    bound for every n >= 1 and radius R > (1 + sqrt(2)) / 2; and a 6-state
+    symmetric unit-variance non-Rademacher triple attaining sqrt(3/2) > (1 + sqrt(2)) / 2.
+    https://mathdiscoveries.org/results/three-vector-rademacher-complexity-bound
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.PR", "math.CO", "cs.LG"]
+  msc2020: ["60E15", "60G50", "68Q32"]
+
+sources:
+  - title: "Sharp (1 + sqrt(2))/2 Three-Vector Finite-Class Rademacher Complexity Bound"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/three-vector-rademacher-complexity-bound"
+    type: paper
+    location: "https://mathdiscoveries.org/results/three-vector-rademacher-complexity-bound"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion catalog record (https://mathdiscoveries.org/results/three-vector-rademacher-complexity-bound). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Some applications of concentration inequalities to statistics"
+    authors:
+      - "Pascal Massart"
+    id: "doi:10.5802/afst.961"
+    type: paper
+    location: "https://doi.org/10.5802/afst.961"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Ann. Fac. Sci. Toulouse Math. (6) 9 (2000), no. 2, 245-303. Classical Massart Finite Class Lemma sqrt(2 ln m) (metadata checked, full text unread)."
+  - title: "A tight Gaussian bound for weighted sums of Rademacher random variables"
+    authors:
+      - "Vidmantas Kastytis Bentkus"
+      - "Dainius Dzindzalieta"
+    id: "doi:10.3150/14-BEJ603"
+    type: paper
+    location: "https://doi.org/10.3150/14-BEJ603"
+    relationship: background
+    author_endorsement: n/a
+    note: "Bernoulli 21 (2015), no. 2, 1231-1237, Zbl 1332.60064. Contextual background (metadata checked, full text unread)."
+  - title: "Concentration inequalities for bounded functionals via log-Sobolev-type inequalities"
+    authors:
+      - "Friedrich Götze"
+      - "Holger Sambale"
+      - "Arthur Sinulis"
+    id: "doi:10.1007/s10959-020-01016-x"
+    type: paper
+    location: "https://doi.org/10.1007/s10959-020-01016-x"
+    relationship: background
+    author_endorsement: n/a
+    note: "Journal of Theoretical Probability 34 (2021), no. 3, 1623-1652 (arXiv:1812.01092). Contextual background (abstract checked, full text unread)."
+  - title: "Localization of VC classes: beyond local Rademacher complexities"
+    authors:
+      - "Nikita Zhivotovskiy"
+      - "Steve Hanneke"
+    id: "doi:10.1016/j.tcs.2017.12.029"
+    type: paper
+    location: "https://doi.org/10.1016/j.tcs.2017.12.029"
+    relationship: background
+    author_endorsement: n/a
+    note: "Theoretical Computer Science (2018), Zbl 1398.68471 / Zbl 1398.68472. Contextual background (metadata checked, full text unread)."
+  - title: "Rademacher-Gaussian tail comparison for complex coefficients and related problems"
+    authors:
+      - "Giorgos Chasapis"
+      - "Ruoyuan Liu"
+      - "Tomasz Tkocz"
+    id: "doi:10.1090/proc/15718"
+    type: paper
+    location: "https://doi.org/10.1090/proc/15718"
+    relationship: background
+    author_endorsement: n/a
+    note: "Proc. Amer. Math. Soc. 150 (2021), no. 3, 1339-1349. Contextual background (abstract checked, full text unread)."
+  - title: "Stability of Khintchine inequalities with optimal constants between the second and the p-th moment for p >= 3"
+    authors:
+      - "Jacek Jakimiuk"
+    id: "arXiv:2503.07001"
+    type: paper
+    location: "https://arxiv.org/abs/2503.07001"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "arXiv:2503.07001 (2025). Contextual background (abstract checked, full text unread)."
+  - title: "Convex order under majorization for projections of ell-p balls"
+    authors:
+      - "Soufiane Fafe"
+    id: "arXiv:2605.11451"
+    type: paper
+    location: "https://arxiv.org/abs/2605.11451"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "arXiv:2605.11451 (2026). Contextual background (abstract checked, full text unread)."
+  - title: "Notes on constants for maxima of Rademacher averages"
+    authors:
+      - "Woonyoung Chang"
+    id: "arXiv:2606.30411"
+    type: paper
+    location: "https://arxiv.org/abs/2606.30411"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "arXiv:2606.30411 (2026). Contextual background (abstract checked, full text unread)."
+  - title: "Fourth-Moment Geometry of Rademacher Sums"
+    authors:
+      - "Peigan Gao"
+      - "Jian Qian"
+    id: "arXiv:2608.17802"
+    type: paper
+    location: "https://arxiv.org/abs/2608.17802"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "arXiv:2608.17802 (2026). Contextual background (abstract checked, full text unread)."
+  - title: "Stability of Szarek's inequality with best constant"
+    authors:
+      - "Xinyuan Xie"
+    id: "arXiv:2610.07526"
+    type: paper
+    location: "https://arxiv.org/abs/2610.07526"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "arXiv:2610.07526 (2026). Contextual background (abstract checked, full text unread)."
+
+related_formalizations: []
+
+status:
+  scope: "Lean 4 + Mathlib formalization (zero sorry in Solution.lean and the audited library, zero native_decide, standard axioms only; Challenge.lean intentionally holds the 6 Palomar Comparator specification sorry placeholders). Proves all 6 of 6 compared claims (6 of 6 main results, 6 of 6 abstract claims; 10 explicitly queried public declarations audited in Verify.lean) unconditionally in pure-kernel Lean 4."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud and local machines"
+      prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the published repository; automated AI systems carried out mathematical discovery, proof drafting, Lean 4 formalization, and statement-fidelity checks, while local mechanical proof checking was performed by the Lean 4 kernel (lake build and Verify.lean axiom checks); independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build and Verify.lean axiom checks on Solution.lean and the library) performed local mechanical proof checking. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "All 6 of 6 compared theorems (6 of 6 main results, 6 of 6 abstract claims) are proved unconditionally in pure-kernel Lean 4 with zero external hypotheses and zero unformalized ledger claims."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "Checked via ThreeVectorRademacher/Verify.lean and ThreeVectorRademacher/Sanity.lean (10 explicitly queried public declarations in Verify.lean; 13 public Sanity theorems covering all 4 public definitions and all 5 binder-bearing compared theorems; zero sorry, zero native_decide, and standard axioms only in Solution.lean and the audited library; Challenge.lean intentionally holds the 6 Palomar Comparator specification sorry placeholders). Independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission. An automated statement-fidelity assessment recorded in ThreeVectorRademacher/fidelity.json maps all 6 formal Lean theorem statements against their informal mathematical statements, together with hypothesis-satisfiability witness references and all 17 footgun signoffs. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "ThreeVectorRademacher"
+  statements:
+    - source: "C01 (Challenge.lean)"
+      lean: "ThreeVectorRademacher.rademacher_max_three_le"
+      module: "Challenge"
+      status: proved
+      note: "Main theorem: for all n >= 1 and unit-ball v_1, v_2, v_3 in R^n, radMaxThree v_1 v_2 v_3 <= (1 + sqrt 2) / 2."
+    - source: "C02 (Challenge.lean)"
+      lean: "ThreeVectorRademacher.rademacher_hinge_le"
+      module: "Challenge"
+      status: proved
+      note: "Sharp single-vector shifted-hinge theorem: for all n and unit-ball v in R^n, radHinge v <= (sqrt 2 - 1) / 2."
+    - source: "C03 (Challenge.lean)"
+      lean: "ThreeVectorRademacher.rademacher_max_three_sharp_all_n"
+      module: "Challenge"
+      status: proved
+      note: "Universal sharpness: for every n >= 2, there exist unit-ball v_1, v_2, v_3 in R^n attaining radMaxThree = (1 + sqrt 2) / 2."
+    - source: "C04 (Challenge.lean)"
+      lean: "ThreeVectorRademacher.rademacher_max_three_n2_exact"
+      module: "Challenge"
+      status: proved
+      note: "Direct dimension-2 proof of radMaxThree v_1 v_2 v_3 <= (1 + sqrt 2) / 2 for all unit-ball triples in R^2."
+    - source: "C05 (Challenge.lean)"
+      lean: "ThreeVectorRademacher.strict_necessity_unit_ball"
+      module: "Challenge"
+      status: proved
+      note: "Failure above the bound: for n >= 1 and R > (1 + sqrt 2) / 2, vectors of squared norms R^2, R^2, 0 exceed (1 + sqrt 2) / 2."
+    - source: "C06 (Challenge.lean)"
+      lean: "ThreeVectorRademacher.non_rademacher_symmetric_obstruction"
+      module: "Challenge"
+      status: proved
+      note: "Symmetric non-Rademacher obstruction: 6-state sign-symmetric zero-mean unit-variance triple attains expected maximum sqrt(3/2) > (1 + sqrt 2) / 2."

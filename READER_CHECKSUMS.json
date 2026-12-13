@@ -1,0 +1,46 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
+  "files": [
+    {
+      "path": "CITATION.cff",
+      "source_sha256": "72ea0cea609f1bc518426e9760c3ce31d81118f2d5e96d03065bc279e512aef6",
+      "source_lines": 11,
+      "reader_sha256": "4d0b72fc2dc082d9406659d580c4ac910ebb9f7f3f9efec4ea3be2dcbc669b43",
+      "reader_lines": 10,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "b3a3cb8c737d921d534c7a849e1a7b4cd590b5be367da20b070181661cf66d67",
+      "source_lines": 43,
+      "reader_sha256": "c7f48dc0782f522050a2b04304c4c4d4ce2ff2d0bcb03f7b18053e853c88b0b8",
+      "reader_lines": 45,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "ThreeVectorRademacher/fidelity.json",
+      "source_sha256": "9519339a7be7e9fabccb13a3b890d1a5d532c2e16e322db14a76f6c93a04d1af",
+      "source_lines": 258,
+      "reader_sha256": "315a1e1511db2c8ab5de3ddbb0a0bb130a952616d002e710d0b794ab184550a8",
+      "reader_lines": 214,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "ThreeVectorRademacher/receipt.json",
+      "source_sha256": "121809e1795802aaf9699b78e2195a5d329d1c9a84e9cb58a9fcb7e245a37ce1",
+      "source_lines": 1034,
+      "reader_sha256": "2c37e6d144695e3643db960f61da34539151587937e5b0ea6acb3c2756760a5d",
+      "reader_lines": 923,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "8ddab106cabaa8331159eeea83712ba89fcadb3c315466903ad0bfa4ca35c49d",
+      "source_lines": 198,
+      "reader_sha256": "d77008ff30e99ac682a4f80f0402c45ddebe47d7fea9b61c79008c0f842713c6",
+      "reader_lines": 198,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "upload_type": "software",
+  "title": "Sharp (1 + sqrt(2))/2 Three-Vector Finite-Class Rademacher Complexity Bound",
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "license": "Apache-2.0",
+  "description": "Standalone pure-kernel Lean 4 + Mathlib formalization proving the sharp (1 + sqrt(2))/2 upper bound on the three-vector finite-class Rademacher complexity E[max(<eps, v_1>, <eps, v_2>, <eps, v_3>)] over the closed Euclidean unit ball in R^n (n >= 1), together with the sharp single-vector shifted-hinge theorem E[(<eps, v> - (2 - sqrt(2)))_+] <= (sqrt(2) - 1)/2, universal attainment for all n >= 2, direct n = 2 exactness, strict necessity of the unit-ball constraint, and the 6-state non-Rademacher symmetric unit-variance obstruction achieving sqrt(3/2). Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "formal verification",
+    "probability",
+    "Rademacher complexity",
+    "Massart lemma",
+    "Khintchine inequality",
+    "Palomar Registry"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/three-vector-rademacher-complexity-bound",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://doi.org/10.5802/afst.961",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.3150/14-bej603",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s10959-020-01016-x",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.tcs.2017.12.029",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1090/proc/15718",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2503.07001",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2605.11451",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2606.30411",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2608.17802",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2610.07526",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    }
+  ]
+}

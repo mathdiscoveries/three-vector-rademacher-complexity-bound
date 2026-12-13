@@ -1,0 +1,43 @@
+ThreeVectorRademacher.sign : Bool → ℝ
+'ThreeVectorRademacher.sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ThreeVectorRademacher.IsUnitBall : {n : ℕ} → (Fin n → ℝ) → Prop
+'ThreeVectorRademacher.IsUnitBall' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ThreeVectorRademacher.radMaxThree : {n : ℕ} → (Fin n → ℝ) → (Fin n → ℝ) → (Fin n → ℝ) → ℝ
+'ThreeVectorRademacher.radMaxThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+@ThreeVectorRademacher.radHinge : {n : ℕ} → (Fin n → ℝ) → ℝ
+'ThreeVectorRademacher.radHinge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ThreeVectorRademacher.rademacher_max_three_le : ∀ (n : ℕ),
+  1 ≤ n →
+    ∀ (v₁ v₂ v₃ : Fin n → ℝ),
+      ThreeVectorRademacher.IsUnitBall v₁ →
+        ThreeVectorRademacher.IsUnitBall v₂ →
+          ThreeVectorRademacher.IsUnitBall v₃ → ThreeVectorRademacher.radMaxThree v₁ v₂ v₃ ≤ (1 + √2) / 2
+'ThreeVectorRademacher.rademacher_max_three_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+ThreeVectorRademacher.rademacher_hinge_le : ∀ (n : ℕ) (v : Fin n → ℝ),
+  ThreeVectorRademacher.IsUnitBall v → ThreeVectorRademacher.radHinge v ≤ (√2 - 1) / 2
+'ThreeVectorRademacher.rademacher_hinge_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+ThreeVectorRademacher.rademacher_max_three_sharp_all_n : ∀ (n : ℕ),
+  2 ≤ n →
+    ∃ v₁ v₂ v₃,
+      ThreeVectorRademacher.IsUnitBall v₁ ∧
+        ThreeVectorRademacher.IsUnitBall v₂ ∧
+          ThreeVectorRademacher.IsUnitBall v₃ ∧ ThreeVectorRademacher.radMaxThree v₁ v₂ v₃ = (1 + √2) / 2
+'ThreeVectorRademacher.rademacher_max_three_sharp_all_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+ThreeVectorRademacher.rademacher_max_three_n2_exact : ∀ (v₁ v₂ v₃ : Fin 2 → ℝ),
+  ThreeVectorRademacher.IsUnitBall v₁ →
+    ThreeVectorRademacher.IsUnitBall v₂ →
+      ThreeVectorRademacher.IsUnitBall v₃ → ThreeVectorRademacher.radMaxThree v₁ v₂ v₃ ≤ (1 + √2) / 2
+'ThreeVectorRademacher.rademacher_max_three_n2_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+ThreeVectorRademacher.strict_necessity_unit_ball : ∀ (n : ℕ),
+  1 ≤ n →
+    ∀ (R : ℝ),
+      (1 + √2) / 2 < R →
+        ∃ v₁ v₂ v₃,
+          ∑ i, v₁ i ^ 2 = R ^ 2 ∧
+            ∑ i, v₂ i ^ 2 = R ^ 2 ∧ ∑ i, v₃ i ^ 2 = 0 ∧ (1 + √2) / 2 < ThreeVectorRademacher.radMaxThree v₁ v₂ v₃
+'ThreeVectorRademacher.strict_necessity_unit_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+ThreeVectorRademacher.non_rademacher_symmetric_obstruction : ∃ Z,
+  (∀ (j : Fin 3), 1 / 6 * ∑ ω, Z ω j = 0) ∧
+    (∀ (j : Fin 3), 1 / 6 * ∑ ω, Z ω j ^ 2 = 1) ∧
+      1 / 6 * ∑ ω, max (max (Z ω 0) (Z ω 1)) (Z ω 2) = √(3 / 2) ∧ (1 + √2) / 2 < √(3 / 2)
+'ThreeVectorRademacher.non_rademacher_symmetric_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

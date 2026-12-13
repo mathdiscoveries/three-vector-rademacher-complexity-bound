@@ -1,0 +1,214 @@
+{
+  "schema_version": 2,
+  "target": "ThreeVectorRademacher",
+  "spec_module": "Challenge",
+  "sources_sha256": "4837a0ac529a8c8c9bbdcd50c7160bea946e7ec7b7d98a9d4923834381039213",
+  "verdict": "PASS",
+  "scope": {
+    "claims_total": 6,
+    "claims_exact_in_lean": 6,
+    "claims_external_compute_scale": 0,
+    "audited_public_declarations": "10 explicitly queried public declarations across Defs.lean (4 definitions) and Basic.lean (6 compared theorems)",
+    "lean_files": 7,
+    "sanity_public_theorems": 13,
+    "summary": "All six main statements and all five designated abstract statements agree exactly with the formalized claims. C04 is the separate two-dimensional upper bound. The solution imports the implementation independently of the six Challenge stubs. Five witnesses cover every theorem with leading binders, and four affirmative and four negative tests cover the definitions. The finite Python checks are diagnostic. No claim depends on external computation."
+  },
+  "external_hypotheses": [],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "informal_statement": "For every natural number $n \\ge 1$ and every three vectors `v₁, v₂, v₃ : Fin n → ℝ` satisfying `IsUnitBall v₁`, `IsUnitBall v₂`, and `IsUnitBall v₃`, we have `radMaxThree v₁ v₂ v₃ ≤ (1 + Real.sqrt 2) / 2`.",
+      "lean_theorem": "ThreeVectorRademacher.rademacher_max_three_le",
+      "lean_statement_sha256": "3fc3816d40e7cefcc8ddbfc86914b1b92206c4a9e1f5ab39acb67955e7489221",
+      "nonvacuous_witness": "ThreeVectorRademacher.Sanity.rademacher_max_three_le_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "role": "main"
+    },
+    {
+      "claim_id": "C02",
+      "informal_statement": "For every natural number $n \\in \\mathbb{N}$ and every vector `v : Fin n → ℝ` satisfying `IsUnitBall v`, we have `radHinge v ≤ (Real.sqrt 2 - 1) / 2`.",
+      "lean_theorem": "ThreeVectorRademacher.rademacher_hinge_le",
+      "lean_statement_sha256": "c8d6752be7ccfe83cb9f5099961ee1014f1aecfe951a8c0764d601d03709ae0c",
+      "nonvacuous_witness": "ThreeVectorRademacher.Sanity.rademacher_hinge_le_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "role": "main"
+    },
+    {
+      "claim_id": "C03",
+      "informal_statement": "For every natural number $n \\ge 2$, there exist three vectors `v₁, v₂, v₃ : Fin n → ℝ` satisfying `IsUnitBall v₁`, `IsUnitBall v₂`, `IsUnitBall v₃`, and `radMaxThree v₁ v₂ v₃ = (1 + Real.sqrt 2) / 2`.",
+      "lean_theorem": "ThreeVectorRademacher.rademacher_max_three_sharp_all_n",
+      "lean_statement_sha256": "540122e1b8cbe58594b0c63dbc3bb312a8e32a2c7178c34ab37a674d24ed604b",
+      "nonvacuous_witness": "ThreeVectorRademacher.Sanity.rademacher_max_three_sharp_all_n_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "role": "main"
+    },
+    {
+      "claim_id": "C04",
+      "informal_statement": "For every three vectors `v₁, v₂, v₃ : Fin 2 → ℝ` satisfying `IsUnitBall v₁`, `IsUnitBall v₂`, and `IsUnitBall v₃`, we have `radMaxThree v₁ v₂ v₃ ≤ (1 + Real.sqrt 2) / 2`.",
+      "lean_theorem": "ThreeVectorRademacher.rademacher_max_three_n2_exact",
+      "lean_statement_sha256": "19e8e2bc13e3eb446b7a7c6ee333fa45392dc749477ba1eacf5036406d6e5ecd",
+      "nonvacuous_witness": "ThreeVectorRademacher.Sanity.rademacher_max_three_n2_exact_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "role": "main"
+    },
+    {
+      "claim_id": "C05",
+      "informal_statement": "For every natural number $n \\ge 1$ and every real number $R > (1 + \\sqrt{2}) / 2$, there exist three vectors `v₁, v₂, v₃ : Fin n → ℝ` with squared Euclidean norms `∑ i, (v₁ i) ^ 2 = R ^ 2`, `∑ i, (v₂ i) ^ 2 = R ^ 2`, and `∑ i, (v₃ i) ^ 2 = 0` such that `(1 + Real.sqrt 2) / 2 < radMaxThree v₁ v₂ v₃`.",
+      "lean_theorem": "ThreeVectorRademacher.strict_necessity_unit_ball",
+      "lean_statement_sha256": "e0f5b5abc2bcb007d68691fff6f46b83a94a186e5ca8cbacc94ec66e62638388",
+      "nonvacuous_witness": "ThreeVectorRademacher.Sanity.strict_necessity_unit_ball_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "role": "main"
+    },
+    {
+      "claim_id": "C06",
+      "informal_statement": "Closed (zero-binder) proposition: there exists a 6-state matrix `Z : Fin 6 → Fin 3 → ℝ` such that every coordinate `j : Fin 3` has equiprobable mean `((1 : ℝ) / 6) * ∑ ω, Z ω j = 0` and variance `((1 : ℝ) / 6) * ∑ ω, (Z ω j) ^ 2 = 1`, the expected maximum satisfies `((1 : ℝ) / 6) * ∑ ω, max (max (Z ω 0) (Z ω 1)) (Z ω 2) = Real.sqrt (3 / 2)`, and `(1 + Real.sqrt 2) / 2 < Real.sqrt (3 / 2)`.",
+      "lean_theorem": "ThreeVectorRademacher.non_rademacher_symmetric_obstruction",
+      "lean_statement_sha256": "fdae5b77f2b5758a5e38be1a5e02091e61dd290e569623cb7f0284a9858440ed",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "role": "main"
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "kind": "division_operator",
+      "declaration": "ThreeVectorRademacher.non_rademacher_symmetric_obstruction",
+      "justification": "The mean, second moment and mean maximum each use real weight 1/6. Both 3/2 and (1 + √2)/2 use denominator 2. The constants 6 and 2 are strictly positive."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "ThreeVectorRademacher.non_rademacher_symmetric_obstruction",
+      "justification": "Both occurrences of √(3/2) use the positive real ratio 3/2, and √2 in the comparison uses 2 > 0. All roots are principal real roots."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "ThreeVectorRademacher.radHinge",
+      "justification": "The normalization divides by real 2ⁿ, positive for every natural n. At n = 0 the denominator is 1 for the unique empty assignment."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "ThreeVectorRademacher.radHinge",
+      "justification": "The shift 2 − √2 uses the positive radicand 2. Since 1 < √2 < 2, the threshold lies strictly between 0 and 1."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "ThreeVectorRademacher.radMaxThree",
+      "justification": "The common sign space has exactly 2ⁿ assignments. Its cardinality as a real number is positive for all n, including 2⁰ = 1."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "ThreeVectorRademacher.rademacher_hinge_le",
+      "justification": "The whole difference √2 − 1 is divided by the positive real constant 2, independently of the dimension and vector."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "ThreeVectorRademacher.rademacher_hinge_le",
+      "justification": "The hinge upper bound uses √2 with 2 > 0, giving a positive numerator √2 − 1."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "ThreeVectorRademacher.rademacher_max_three_le",
+      "justification": "The upper bound divides 1 + √2 by the fixed positive real 2. There is no dimension-dependent divisor in this constant."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "ThreeVectorRademacher.rademacher_max_three_le",
+      "justification": "The only root in the bound is the principal root of 2 > 0. Its input is independent of all three vectors."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "ThreeVectorRademacher.rademacher_max_three_n2_exact",
+      "justification": "In dimension two the divisor in (1 + √2)/2 is real 2 > 0. The separate average in radMaxThree has four terms of weight 1/4."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "ThreeVectorRademacher.rademacher_max_three_n2_exact",
+      "justification": "The two-dimensional comparison uses √2 at the strictly positive constant 2, regardless of the signed sums."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "ThreeVectorRademacher.rademacher_max_three_sharp_all_n",
+      "justification": "The value attained by the witnesses has denominator 2 > 0 in ℝ. The equality introduces no division by a witness norm."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "ThreeVectorRademacher.rademacher_max_three_sharp_all_n",
+      "justification": "The equality uses the positive root of 2. The proof also uses its reciprocal, well defined because √2 > 0."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "ThreeVectorRademacher.strict_necessity_unit_ball",
+      "justification": "Both strict inequalities use the same quotient (1 + √2)/2 with positive real denominator 2. Neither side divides by R."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "ThreeVectorRademacher.strict_necessity_unit_ball",
+      "justification": "The premise and the conclusion both take the square root of 2 > 0. No radicand depends on R or on a coordinate."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "ThreeVectorRademacher.radHinge",
+      "justification": "At Challenge.lean line 51, sign and the vector entries are real, so their signed sum lies in ℝ. Real.sqrt 2 fixes the threshold 2 − √2 in ℝ. Both subtractions use real arithmetic and can preserve a negative difference. Only the outer max with 0 takes the positive part."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "ThreeVectorRademacher.rademacher_hinge_le",
+      "justification": "At Challenge.lean line 66, Real.sqrt 2 has type ℝ, so the numeral 1 and the difference √2 − 1 are real. Division by the positive real 2 gives the real bound compared with radHinge v. No natural-number truncation occurs."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "ThreeVectorRademacher.sign",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger §1, sign — Boolean parametrization of {−1, 1} in ℝ",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "The true branch returns 1 and the false branch returns −1. This bijection turns the uniform Boolean cube into independent fair signs."
+    },
+    {
+      "decl": "ThreeVectorRademacher.IsUnitBall",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger §1, IsUnitBall — Closed Euclidean unit ball in ℝⁿ",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "For real functions on Fin n the sum of coordinate squares is the squared Euclidean norm. The test ≤ 1 includes the boundary, the origin and the empty vector."
+    },
+    {
+      "decl": "ThreeVectorRademacher.radMaxThree",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger §1, radMaxThree — Uniform expectation of the maximum of three Rademacher linear forms",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "The weight is 2⁻ⁿ for each common sign assignment. The pointwise maximum has exactly three entries, allowing ties, repetitions and negative values. There is no extra sample-size factor or norm premise."
+    },
+    {
+      "decl": "ThreeVectorRademacher.radHinge",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger §1, radHinge — Expected positive part of a shifted Rademacher linear form",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "For each sign assignment one subtracts 2 − √2 from the full signed sum, takes its maximum with 0 and averages over all 2ⁿ assignments. The definition admits unrestricted real inputs and gives zero in dimension zero."
+    }
+  ]
+}
