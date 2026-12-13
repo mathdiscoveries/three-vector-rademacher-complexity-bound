@@ -12,7 +12,10 @@ project:
     <= (sqrt(2) - 1) / 2 on the closed unit ball; universal exact attainment
     (1 + sqrt(2)) / 2 for every n >= 2; a direct n = 2 proof; failure of the
     bound for every n >= 1 and radius R > (1 + sqrt(2)) / 2; and a 6-state
-    symmetric unit-variance non-Rademacher triple attaining sqrt(3/2) > (1 + sqrt(2)) / 2.
+    equiprobable mean-zero unit-variance triple attaining expected maximum
+    sqrt(3/2) > (1 + sqrt(2)) / 2 (the proof exhibits a sign-paired witness;
+    joint sign symmetry is a property of that witness rather than an explicit
+    conjunct of the compared existential statement).
     https://mathdiscoveries.org/results/three-vector-rademacher-complexity-bound
   authors:
     - "Tyler B. Hughes"
@@ -135,7 +138,7 @@ sources:
 related_formalizations: []
 
 status:
-  scope: "Lean 4 + Mathlib formalization (zero sorry in Solution.lean and the audited library, zero native_decide, standard axioms only; Challenge.lean intentionally holds the 6 Palomar Comparator specification sorry placeholders). Proves all 6 of 6 compared claims (6 of 6 main results, 6 of 6 abstract claims; 10 explicitly queried public declarations audited in Verify.lean) unconditionally in pure-kernel Lean 4."
+  scope: "Lean 4 + Mathlib formalization (zero sorry in Solution.lean and the audited library, zero native_decide, standard axioms only; Challenge.lean intentionally holds the 6 Palomar Comparator specification sorry placeholders). Proves all 6 of 6 compared claims (6 of 6 main results, 6 of 6 abstract claims; 10 explicitly queried declarations audited in Verify.lean covering the 4 named definitions in Defs.lean and 6 compared theorems in Basic.lean, plus 13 separate public Sanity theorems compiled in Sanity.lean) unconditionally in pure-kernel Lean 4."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -155,13 +158,13 @@ automation:
   notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build and Verify.lean axiom checks on Solution.lean and the library) performed local mechanical proof checking. No human mathematician has yet refereed the proof."
 
 fidelity:
-  divergences: "All 6 of 6 compared theorems (6 of 6 main results, 6 of 6 abstract claims) are proved unconditionally in pure-kernel Lean 4 with zero external hypotheses and zero unformalized ledger claims."
+  divergences: "All 6 of 6 compared theorems (6 of 6 main results, 6 of 6 abstract claims) are proved unconditionally in pure-kernel Lean 4 with zero external hypotheses and zero unformalized ledger claims, matching the two theorems and four companion propositions of the companion paper. Scope notes: C05 (strict_necessity_unit_ball) proves failure of the bound for radius R > (1 + sqrt(2)) / 2 in every dimension n >= 1 (not for 1 < R <= (1 + sqrt(2)) / 2); C06 (non_rademacher_symmetric_obstruction) asserts existence of a 6-state equiprobable mean-zero unit-variance triple with expected maximum sqrt(3/2) > (1 + sqrt(2)) / 2, while joint sign symmetry (negation pairing of the six rows) is a property of the concrete proof witness in Basic.lean rather than an explicit conjunct of the compared existential statement."
 
 review:
   status: agent-reviewed
   reviewers:
     - "AI systems (automated statement-fidelity assessment)"
-  notes: "Checked via ThreeVectorRademacher/Verify.lean and ThreeVectorRademacher/Sanity.lean (10 explicitly queried public declarations in Verify.lean; 13 public Sanity theorems covering all 4 public definitions and all 5 binder-bearing compared theorems; zero sorry, zero native_decide, and standard axioms only in Solution.lean and the audited library; Challenge.lean intentionally holds the 6 Palomar Comparator specification sorry placeholders). Independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission. An automated statement-fidelity assessment recorded in ThreeVectorRademacher/fidelity.json maps all 6 formal Lean theorem statements against their informal mathematical statements, together with hypothesis-satisfiability witness references and all 17 footgun signoffs. No human mathematician has yet refereed the proof."
+  notes: "Checked via ThreeVectorRademacher/Verify.lean and ThreeVectorRademacher/Sanity.lean (10 explicitly queried declarations in Verify.lean covering the 4 named definitions in Defs.lean and 6 compared theorems in Basic.lean; 13 separate public Sanity theorems in Sanity.lean covering all 4 public definitions and all 5 binder-bearing compared theorems; zero sorry, zero native_decide, and standard axioms only in Solution.lean and the audited library; Challenge.lean intentionally holds the 6 Palomar Comparator specification sorry placeholders). Independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission. An automated statement-fidelity assessment recorded in ThreeVectorRademacher/fidelity.json maps all 6 formal Lean theorem statements against their informal mathematical statements, together with hypothesis-satisfiability witness references and all 17 footgun signoffs. No human mathematician has yet refereed the proof."
 
 alignment:
   namespace: "ThreeVectorRademacher"
@@ -190,9 +193,9 @@ alignment:
       lean: "ThreeVectorRademacher.strict_necessity_unit_ball"
       module: "Challenge"
       status: proved
-      note: "Failure above the bound: for n >= 1 and R > (1 + sqrt 2) / 2, vectors of squared norms R^2, R^2, 0 exceed (1 + sqrt 2) / 2."
+      note: "Failure above the bound: for every n >= 1 and R > (1 + sqrt 2) / 2, there exist vectors of squared norms R^2, R^2, 0 whose three-vector Rademacher complexity exceeds (1 + sqrt 2) / 2."
     - source: "C06 (Challenge.lean)"
       lean: "ThreeVectorRademacher.non_rademacher_symmetric_obstruction"
       module: "Challenge"
       status: proved
-      note: "Symmetric non-Rademacher obstruction: 6-state sign-symmetric zero-mean unit-variance triple attains expected maximum sqrt(3/2) > (1 + sqrt 2) / 2."
+      note: "Six-state mean-zero unit-variance obstruction: exists a 6-state equiprobable triple with mean 0 and variance 1 in each coordinate attaining expected maximum sqrt(3/2) > (1 + sqrt 2) / 2 (joint sign symmetry is a property of the concrete 6-row proof witness in Basic.lean and is not an explicit conjunct of the compared theorem type)."

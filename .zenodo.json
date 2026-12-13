@@ -8,7 +8,7 @@
     }
   ],
   "license": "Apache-2.0",
-  "description": "Standalone pure-kernel Lean 4 + Mathlib formalization proving the sharp (1 + sqrt(2))/2 upper bound on the three-vector finite-class Rademacher complexity E[max(<eps, v_1>, <eps, v_2>, <eps, v_3>)] over the closed Euclidean unit ball in R^n (n >= 1), together with the sharp single-vector shifted-hinge theorem E[(<eps, v> - (2 - sqrt(2)))_+] <= (sqrt(2) - 1)/2, universal attainment for all n >= 2, direct n = 2 exactness, strict necessity of the unit-ball constraint, and the 6-state non-Rademacher symmetric unit-variance obstruction achieving sqrt(3/2). Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "description": "Standalone pure-kernel Lean 4 + Mathlib formalization proving the sharp (1 + sqrt(2))/2 upper bound on the three-vector finite-class Rademacher complexity E[max(<eps, v_1>, <eps, v_2>, <eps, v_3>)] over the closed Euclidean unit ball in R^n (n >= 1), together with the sharp single-vector shifted-hinge theorem E[(<eps, v> - (2 - sqrt(2)))_+] <= (sqrt(2) - 1)/2, universal attainment for all n >= 2, direct n = 2 exactness, failure of the bound for every n >= 1 and radius R > (1 + sqrt(2))/2, and a 6-state equiprobable mean-zero unit-variance triple achieving expected maximum sqrt(3/2) > (1 + sqrt(2))/2 (joint sign symmetry holds for the concrete proof witness rather than as an explicit conjunct of the compared existential statement). Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
   "keywords": [
     "Lean 4",
     "Mathlib",

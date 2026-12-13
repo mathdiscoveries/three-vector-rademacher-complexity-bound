@@ -21,9 +21,11 @@ Proves all 6 compared theorems declared in `Challenge.lean`:
    `E_ε[(⟨ε, v⟩ - (2 - √2))₊] ≤ (√2 - 1) / 2` on the unit ball.
 3. `rademacher_max_three_sharp_all_n`: universal exact attainment `(1 + √2) / 2` for all `n ≥ 2`.
 4. `rademacher_max_three_n2_exact`: direct complete proof in dimension `n = 2`.
-5. `strict_necessity_unit_ball`: strict necessity of the unit-ball norm constraint for all `n ≥ 1`.
-6. `non_rademacher_symmetric_obstruction`: 6-state symmetric unit-variance non-Rademacher triple
-   achieving `√(3 / 2) > (1 + √2) / 2`.
+5. `strict_necessity_unit_ball`: failure of the `(1 + √2) / 2` bound for every `n ≥ 1` and radius
+   `R > (1 + √2) / 2` (vectors of squared norms `R²`, `R²`, and `0`).
+6. `non_rademacher_symmetric_obstruction`: 6-state equiprobable mean-zero unit-variance triple
+   achieving expected maximum `√(3 / 2) > (1 + √2) / 2` (joint sign symmetry holds for the
+   displayed 6-row proof witness below and is not an explicit conjunct of the compared statement).
 
 Zero `sorry`, zero `native_decide`, standard axioms `{propext, Classical.choice, Quot.sound}` only.
 Generated and checked by AI systems.
@@ -670,7 +672,7 @@ theorem rademacher_max_three_le
   have b₃ := rademacher_hinge_le n v₃ h₃
   linarith
 
-/-! ## 5. Universal Sharpness, `n = 2` Direct Proof, Strict Necessity, and Obstruction -/
+/-! ## 5. Universal Sharpness, `n = 2` Direct Proof, Radius Failure Threshold, and Obstruction -/
 
 private lemma sign_true : sign true = 1 := rfl
 private lemma sign_false : sign false = -1 := rfl
@@ -928,9 +930,11 @@ theorem rademacher_max_three_n2_exact
   simp only [f] at h4
   linarith
 
-/-- Strict necessity of the unit-ball constraint for every `n ≥ 1`: for any `R > (1 + √2) / 2`,
+/-- Sufficient radius threshold for failure in every dimension `n ≥ 1`: for any `R > (1 + √2) / 2`,
 there exist three vectors in `ℝⁿ` of squared norms `R²`, `R²`, and `0` whose three-vector
-Rademacher complexity strictly exceeds `(1 + √2) / 2`. -/
+Rademacher complexity strictly exceeds `(1 + √2) / 2`. (The interval `1 < R ≤ (1 + √2) / 2` is
+outside the premise; in dimension `n = 1` the bound still holds for every triple of radius up to
+`(1 + √2) / 2`.) -/
 theorem strict_necessity_unit_ball (n : ℕ) (hn : 1 ≤ n) (R : ℝ)
     (hR : (1 + Real.sqrt 2) / 2 < R) :
     ∃ v₁ v₂ v₃ : Fin n → ℝ,
@@ -983,9 +987,14 @@ theorem strict_necessity_unit_ball (n : ℕ) (hn : 1 ≤ n) (R : ℝ)
     rw [heq]
     exact hR
 
-/-- Non-Rademacher symmetric unit-variance obstruction: there exists a 6-state equiprobable
-triple with mean `0` and variance `1` in each coordinate whose expected maximum equals
-`√(3 / 2) > (1 + √2) / 2`. -/
+/-- Six-state mean-zero unit-variance obstruction beyond the Rademacher bound: there exists a
+6-state equiprobable triple with mean `0` and second moment (variance) `1` in each coordinate whose
+expected maximum equals `√(3 / 2) > (1 + √2) / 2` (ruling out any unit-ball Rademacher
+representation by `rademacher_max_three_le`). Note: despite the identifier name, this compared
+existential statement asserts only the coordinate means, second moments, expected maximum, and
+strict gap; joint sign symmetry (negation pairing of the six rows) is a property of the explicit
+proof witness in `ThreeVectorRademacher/Basic.lean` and is not an explicit conjunct of the theorem
+type. -/
 theorem non_rademacher_symmetric_obstruction :
     ∃ Z : Fin 6 → Fin 3 → ℝ,
       (∀ j : Fin 3, ((1 : ℝ) / 6) * ∑ ω : Fin 6, Z ω j = 0) ∧

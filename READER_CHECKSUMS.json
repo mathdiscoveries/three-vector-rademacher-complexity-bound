@@ -11,35 +11,174 @@
       "summary": "standalone reader metadata export"
     },
     {
+      "path": "Challenge.lean",
+      "source_sha256": "0b12d3d14ae7bbd2ab42e6b8a5ff917b9aa9fce97c3b3c671d20214a229c0a5a",
+      "source_lines": 117,
+      "reader_sha256": "0b12d3d14ae7bbd2ab42e6b8a5ff917b9aa9fce97c3b3c671d20214a229c0a5a",
+      "reader_lines": 117,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "bc2bafdf308cbbd0c2cb1f68d9ae17b458c6d3232533b5ee67d177e6f613aaa6",
+      "dossier_code_sha256": "d925e22779d641b5f2fc1b5fac330bfb0fe451f7e85c717df362f748ec1709d4",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
       "path": "README.md",
-      "source_sha256": "b3a3cb8c737d921d534c7a849e1a7b4cd590b5be367da20b070181661cf66d67",
+      "source_sha256": "007902feb02d65f8a9610ef4dd2266a470dbfa76b64b05c5ac2ff47a54201f0b",
       "source_lines": 43,
-      "reader_sha256": "c7f48dc0782f522050a2b04304c4c4d4ce2ff2d0bcb03f7b18053e853c88b0b8",
+      "reader_sha256": "a5b167b6b6ba4a187c7add94980246cc347505ac41676f26d702668568bccdf7",
       "reader_lines": 45,
       "summary": "reader checksum note added"
     },
     {
+      "path": "ThreeVectorRademacher/Basic.lean",
+      "source_sha256": "af8b77c0f1bdaecd872dd4edeab9caba580ae32d005e8ea5259a99e2f0da61af",
+      "source_lines": 1043,
+      "reader_sha256": "af8b77c0f1bdaecd872dd4edeab9caba580ae32d005e8ea5259a99e2f0da61af",
+      "reader_lines": 1043,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "7535a2c6cb22968657ba4dbd4c7e3def15806d317c395eb7a25bcd3ba096b5d3",
+      "dossier_code_sha256": "a78f5ae091279bd7bb1a58cd896be0554c928ff87a081aa8c5d585de08ec2532",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          61,
+          false,
+          "mod_doc"
+        ],
+        [
+          194,
+          false,
+          "mod_doc"
+        ],
+        [
+          420,
+          false,
+          "mod_doc"
+        ],
+        [
+          557,
+          false,
+          "decl_doc"
+        ],
+        [
+          565,
+          false,
+          "decl_doc"
+        ],
+        [
+          577,
+          false,
+          "mod_doc"
+        ],
+        [
+          713,
+          false,
+          "decl_doc"
+        ],
+        [
+          747,
+          false,
+          "decl_doc"
+        ],
+        [
+          816,
+          false,
+          "decl_doc"
+        ],
+        [
+          867,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
       "path": "ThreeVectorRademacher/fidelity.json",
-      "source_sha256": "9519339a7be7e9fabccb13a3b890d1a5d532c2e16e322db14a76f6c93a04d1af",
+      "source_sha256": "f2a9a7da883ef7865fb3d1384cd812438201ed2a63c53f26fbd416b55a9d9757",
       "source_lines": 258,
-      "reader_sha256": "315a1e1511db2c8ab5de3ddbb0a0bb130a952616d002e710d0b794ab184550a8",
+      "reader_sha256": "dffbb37fbef2a240247707ca42be004d53ab92d4e56fed92419893142be00a8b",
       "reader_lines": 214,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "ThreeVectorRademacher/receipt.json",
-      "source_sha256": "121809e1795802aaf9699b78e2195a5d329d1c9a84e9cb58a9fcb7e245a37ce1",
-      "source_lines": 1034,
-      "reader_sha256": "2c37e6d144695e3643db960f61da34539151587937e5b0ea6acb3c2756760a5d",
+      "source_sha256": "0190325e533a50c1525d22aba66b4e5ddd103efe13844052a3c9c205696468e0",
+      "source_lines": 1047,
+      "reader_sha256": "7afcd5d2b15aa86fa639a564776265c58c79b027cdc2700e533564586928e285",
       "reader_lines": 923,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "8ddab106cabaa8331159eeea83712ba89fcadb3c315466903ad0bfa4ca35c49d",
-      "source_lines": 198,
-      "reader_sha256": "d77008ff30e99ac682a4f80f0402c45ddebe47d7fea9b61c79008c0f842713c6",
-      "reader_lines": 198,
+      "source_sha256": "d3daa7d13e5abbeff5bc7943955677f101b5c4e2b43e113ae245abb0e7374866",
+      "source_lines": 201,
+      "reader_sha256": "1fc51b3dcd714da135b3300e9b6f6fe3905ab229522b77acdde5e4f4e377d348",
+      "reader_lines": 201,
       "summary": "standalone reader metadata export"
     }
   ]

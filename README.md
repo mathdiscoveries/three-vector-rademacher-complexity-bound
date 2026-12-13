@@ -5,7 +5,7 @@ Lean 4 + Mathlib formalization packaged for the Palomar Registry.
 - **Author / Maintainer:** Tyler B. Hughes
 - **Companion page:** https://mathdiscoveries.org/results/three-vector-rademacher-complexity-bound
 - **Toolchain:** `leanprover/lean4:v4.35.0` (Mathlib `v4.35.0`)
-- **Coverage:** **6 of 6 (100%)** compared theorems (**6 of 6** main results, **6 of 6** abstract claims), `10` audited public declarations in `ThreeVectorRademacher/Verify.lean`, `13` public kernel-checked tests and non-vacuity witnesses in `ThreeVectorRademacher/Sanity.lean`, `0` `sorry` outside `Challenge.lean`, `0` `native_decide`, standard Lean axioms `{propext, Classical.choice, Quot.sound}` only.
+- **Coverage:** **6 of 6 (100%)** compared theorems (**6 of 6** main results, **6 of 6** abstract claims), `10` explicitly queried declarations in `ThreeVectorRademacher/Verify.lean` (`4` named public definitions in `ThreeVectorRademacher/Defs.lean` and `6` compared theorems in `ThreeVectorRademacher/Basic.lean`), plus `13` separately compiled public tests and non-vacuity witnesses in `ThreeVectorRademacher/Sanity.lean`, `0` `sorry` outside `Challenge.lean`, `0` `native_decide`, standard Lean axioms `{propext, Classical.choice, Quot.sound}` only.
 - **Disclosure:** Generated and checked by AI systems. No human mathematician has yet refereed the proof.
 
 ## Structure
@@ -13,9 +13,9 @@ Lean 4 + Mathlib formalization packaged for the Palomar Registry.
 - `Challenge.lean`: Standalone Palomar Comparator specification exposing `4` tactic-free public definitions (`sign`, `IsUnitBall`, `radMaxThree`, `radHinge`) and `6` compared theorems (`rademacher_max_three_le`, `rademacher_hinge_le`, `rademacher_max_three_sharp_all_n`, `rademacher_max_three_n2_exact`, `strict_necessity_unit_ball`, `non_rademacher_symmetric_obstruction`).
 - `Solution.lean`: Re-exports `ThreeVectorRademacher` with complete pure-kernel proofs matching `Challenge.lean` (`comparator.json`).
 - `ThreeVectorRademacher/Defs.lean`: Tactic-free public definitions matching `Challenge.lean` verbatim.
-- `ThreeVectorRademacher/Basic.lean`: Pure-kernel proofs of all `6` compared theorems (lossless hinge decoupling, exact 2nd/4th and Khintchine 6th-moment upper bound, sextic sum-of-squares majorant for the spread regime, four-point orbit peeling and three quadratic interval majorants for the peaked regime, universal sharpness, `n = 2` pigeonhole proof, failure above the bound for radius `R > (1 + sqrt(2))/2`, and 6-state symmetric non-Rademacher obstruction).
+- `ThreeVectorRademacher/Basic.lean`: Pure-kernel proofs of all `6` compared theorems (lossless hinge decoupling, exact 2nd/4th and Khintchine 6th-moment upper bound, sextic sum-of-squares majorant for the spread regime, four-point orbit peeling and three quadratic interval majorants for the peaked regime, universal sharpness, `n = 2` pigeonhole proof, failure of the bound for every `n >= 1` and radius `R > (1 + sqrt(2))/2`, and a 6-state equiprobable mean-zero unit-variance triple attaining expected maximum `sqrt(3/2) > (1 + sqrt(2))/2`, where joint sign symmetry is a property of the explicit 6-row proof witness rather than an explicit conjunct of the compared existential statement).
 - `ThreeVectorRademacher/Sanity.lean`: Affirmative and negative tests for all `4` public definitions and hypothesis-satisfiability witnesses for all `5` binder-bearing compared theorems.
-- `ThreeVectorRademacher/Verify.lean`: `#check` and `#print axioms` audit across all `10` public declarations.
+- `ThreeVectorRademacher/Verify.lean`: `#check` and `#print axioms` audit covering the `4` named public definitions in `ThreeVectorRademacher/Defs.lean` and the `6` compared theorems in `ThreeVectorRademacher/Basic.lean` (`10` explicitly queried declarations; the `13` public theorems in `ThreeVectorRademacher/Sanity.lean` are compiled separately outside those queries).
 
 ## Building Locally
 

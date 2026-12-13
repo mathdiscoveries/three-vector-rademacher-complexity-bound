@@ -6,7 +6,7 @@
   "spec_footguns": [
     {
       "file": "Challenge.lean",
-      "line": 101,
+      "line": 111,
       "kind": "division_operator",
       "declaration": "ThreeVectorRademacher.non_rademacher_symmetric_obstruction",
       "snippet": "(∀ j : Fin 3, ((1 : ℝ) / 6) * ∑ ω : Fin 6, Z ω j = 0) ∧",
@@ -21,7 +21,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 103,
+      "line": 113,
       "kind": "junk_value_api",
       "declaration": "ThreeVectorRademacher.non_rademacher_symmetric_obstruction",
       "api": "Real.sqrt",
@@ -36,7 +36,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 50,
+      "line": 53,
       "kind": "division_operator",
       "declaration": "ThreeVectorRademacher.radHinge",
       "snippet": "(1 / (2 : ℝ) ^ n) *",
@@ -51,7 +51,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 51,
+      "line": 54,
       "kind": "junk_value_api",
       "declaration": "ThreeVectorRademacher.radHinge",
       "api": "Real.sqrt",
@@ -66,7 +66,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 51,
+      "line": 54,
       "kind": "nat_truncating_sub",
       "declaration": "ThreeVectorRademacher.radHinge",
       "snippet": "∑ ε : Fin n → Bool, max ((∑ i : Fin n, sign (ε i) * v i) - (2 - Real.sqrt 2)) 0",
@@ -77,7 +77,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 42,
+      "line": 45,
       "kind": "division_operator",
       "declaration": "ThreeVectorRademacher.radMaxThree",
       "snippet": "(1 / (2 : ℝ) ^ n) *",
@@ -92,7 +92,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 66,
+      "line": 69,
       "kind": "division_operator",
       "declaration": "ThreeVectorRademacher.rademacher_hinge_le",
       "snippet": "radHinge v ≤ (Real.sqrt 2 - 1) / 2",
@@ -107,7 +107,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 66,
+      "line": 69,
       "kind": "junk_value_api",
       "declaration": "ThreeVectorRademacher.rademacher_hinge_le",
       "api": "Real.sqrt",
@@ -122,7 +122,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 66,
+      "line": 69,
       "kind": "nat_truncating_sub",
       "declaration": "ThreeVectorRademacher.rademacher_hinge_le",
       "snippet": "radHinge v ≤ (Real.sqrt 2 - 1) / 2",
@@ -133,7 +133,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 59,
+      "line": 62,
       "kind": "division_operator",
       "declaration": "ThreeVectorRademacher.rademacher_max_three_le",
       "snippet": "radMaxThree v₁ v₂ v₃ ≤ (1 + Real.sqrt 2) / 2",
@@ -148,7 +148,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 59,
+      "line": 62,
       "kind": "junk_value_api",
       "declaration": "ThreeVectorRademacher.rademacher_max_three_le",
       "api": "Real.sqrt",
@@ -163,7 +163,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 81,
+      "line": 84,
       "kind": "division_operator",
       "declaration": "ThreeVectorRademacher.rademacher_max_three_n2_exact",
       "snippet": "radMaxThree v₁ v₂ v₃ ≤ (1 + Real.sqrt 2) / 2",
@@ -178,7 +178,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 81,
+      "line": 84,
       "kind": "junk_value_api",
       "declaration": "ThreeVectorRademacher.rademacher_max_three_n2_exact",
       "api": "Real.sqrt",
@@ -193,7 +193,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 74,
+      "line": 77,
       "kind": "division_operator",
       "declaration": "ThreeVectorRademacher.rademacher_max_three_sharp_all_n",
       "snippet": "radMaxThree v₁ v₂ v₃ = (1 + Real.sqrt 2) / 2",
@@ -208,7 +208,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 74,
+      "line": 77,
       "kind": "junk_value_api",
       "declaration": "ThreeVectorRademacher.rademacher_max_three_sharp_all_n",
       "api": "Real.sqrt",
@@ -223,7 +223,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 88,
+      "line": 93,
       "kind": "division_operator",
       "declaration": "ThreeVectorRademacher.strict_necessity_unit_ball",
       "snippet": "(hR : (1 + Real.sqrt 2) / 2 < R) :",
@@ -238,7 +238,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 88,
+      "line": 93,
       "kind": "junk_value_api",
       "declaration": "ThreeVectorRademacher.strict_necessity_unit_ball",
       "api": "Real.sqrt",
@@ -273,10 +273,10 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "ThreeVectorRademacher/Sanity.lean",
   "source_files": 5,
-  "sources_sha256": "4837a0ac529a8c8c9bbdcd50c7160bea946e7ec7b7d98a9d4923834381039213",
+  "sources_sha256": "510d54d467be1bc604d1dc066cfd24a7ff9a779b0db38c49e18ed1de755dc976",
   "per_file_sha256": {
     "ThreeVectorRademacher.lean": "06d63b6ca8e42b7960528919a57eb6d7e10c685b35f8f270609e26432b76d33c",
-    "ThreeVectorRademacher/Basic.lean": "7535a2c6cb22968657ba4dbd4c7e3def15806d317c395eb7a25bcd3ba096b5d3",
+    "ThreeVectorRademacher/Basic.lean": "af8b77c0f1bdaecd872dd4edeab9caba580ae32d005e8ea5259a99e2f0da61af",
     "ThreeVectorRademacher/Defs.lean": "eeb48f6519c9b63f1658ef7af232d42d373f52682203e5afd15e6ed4b4850cc4",
     "ThreeVectorRademacher/Sanity.lean": "4b062917ddec0a1cf6cfaadeb69ae085372c6e7aa9f708c3203b01175d26cbc9",
     "ThreeVectorRademacher/Verify.lean": "0fdb68571e257455ea50e4a43f7eb31a660e27cb786ed9d51e1f1cd43e0622a9"
@@ -284,7 +284,7 @@
   "inputs_sha256": {
     "ThreeVectorRademacher/Verify.lean": "0fdb68571e257455ea50e4a43f7eb31a660e27cb786ed9d51e1f1cd43e0622a9",
     "ThreeVectorRademacher.lean": "06d63b6ca8e42b7960528919a57eb6d7e10c685b35f8f270609e26432b76d33c",
-    "ThreeVectorRademacher/Basic.lean": "7535a2c6cb22968657ba4dbd4c7e3def15806d317c395eb7a25bcd3ba096b5d3",
+    "ThreeVectorRademacher/Basic.lean": "af8b77c0f1bdaecd872dd4edeab9caba580ae32d005e8ea5259a99e2f0da61af",
     "ThreeVectorRademacher/Defs.lean": "eeb48f6519c9b63f1658ef7af232d42d373f52682203e5afd15e6ed4b4850cc4",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
     "lake-manifest.json": "0890cdb36e260fd88245a84b1c022e4acf8892cdb761e393dd68e57328ced5c8"
