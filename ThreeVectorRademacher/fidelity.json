@@ -173,7 +173,7 @@
     {
       "decl": "ThreeVectorRademacher.sign",
       "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger §1, line 23 (sign)",
+      "canonical_reference": "The informal claim ledger §1 (sign)",
       "restrictions": [],
       "stated_in": [],
       "restriction_excerpts": [],
@@ -183,7 +183,7 @@
     {
       "decl": "ThreeVectorRademacher.IsUnitBall",
       "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger §1, line 24 (IsUnitBall)",
+      "canonical_reference": "The informal claim ledger §1 (IsUnitBall)",
       "restrictions": [],
       "stated_in": [],
       "restriction_excerpts": [],
@@ -193,7 +193,7 @@
     {
       "decl": "ThreeVectorRademacher.radMaxThree",
       "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger §1, line 25 (radMaxThree)",
+      "canonical_reference": "The informal claim ledger §1 (radMaxThree)",
       "restrictions": [],
       "stated_in": [],
       "restriction_excerpts": [],
@@ -203,7 +203,7 @@
     {
       "decl": "ThreeVectorRademacher.radHinge",
       "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger §1, line 26 (radHinge)",
+      "canonical_reference": "The informal claim ledger §1 (radHinge)",
       "restrictions": [],
       "stated_in": [],
       "restriction_excerpts": [],
