@@ -8,6 +8,27 @@
     },
     {
       "kind": "def",
+      "name": "ThreeVectorRademacher.hybridV1",
+      "type": "(n : ℕ) → Fin n → ℝ",
+      "value": "fun (n : ℕ) (i : Fin n) => if ↑i = 0 then 1 / √2 else if ↑i = 1 then 1 / √2 else 0",
+      "value_typed": "fun (n : ℕ) (i : Fin n) => if (↑i : ℕ) = 0 then 1 / √2 else if (↑i : ℕ) = 1 then 1 / √2 else 0"
+    },
+    {
+      "kind": "def",
+      "name": "ThreeVectorRademacher.hybridV2",
+      "type": "(n : ℕ) → Fin n → ℝ",
+      "value": "fun (n : ℕ) (i : Fin n) => if ↑i = 0 then 1 / √2 else if ↑i = 1 then -(1 / √2) else 0",
+      "value_typed": "fun (n : ℕ) (i : Fin n) => if (↑i : ℕ) = 0 then 1 / √2 else if (↑i : ℕ) = 1 then -(1 / √2) else 0"
+    },
+    {
+      "kind": "def",
+      "name": "ThreeVectorRademacher.hybridV3",
+      "type": "(n : ℕ) → Fin n → ℝ",
+      "value": "fun (n : ℕ) (i : Fin n) => if ↑i = 0 then -1 else 0",
+      "value_typed": "fun (n : ℕ) (i : Fin n) => if (↑i : ℕ) = 0 then -1 else 0"
+    },
+    {
+      "kind": "def",
       "name": "ThreeVectorRademacher.radHinge",
       "type": "{n : ℕ} → (Fin n → ℝ) → ℝ",
       "value": "fun {n : ℕ} (v : Fin n → ℝ) =>\n  1 / 2 ^ n * ∑ ε : Fin n → Bool, max (∑ i : Fin n, ThreeVectorRademacher.sign (ε i) * v i - (2 - √2)) 0"
@@ -32,6 +53,36 @@
     }
   ],
   "footguns": [
+    {
+      "declaration": "ThreeVectorRademacher.hybridV1",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ThreeVectorRademacher.hybridV1",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "ThreeVectorRademacher.hybridV2",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ThreeVectorRademacher.hybridV2",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
     {
       "declaration": "ThreeVectorRademacher.non_rademacher_symmetric_obstruction",
       "details": [
@@ -131,6 +182,21 @@
       "kind": "junk_value_api"
     },
     {
+      "declaration": "ThreeVectorRademacher.rademacher_max_three_sharp_hybrid",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ThreeVectorRademacher.rademacher_max_three_sharp_hybrid",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
       "declaration": "ThreeVectorRademacher.strict_necessity_unit_ball",
       "details": [
         "HDiv.hDiv",
@@ -174,6 +240,11 @@
       "name": "ThreeVectorRademacher.rademacher_max_three_sharp_all_n",
       "statement": "∀ (n : ℕ), 2 ≤ n → ∃ (v₁ : Fin n → ℝ) (v₂ : Fin n → ℝ) (v₃ : Fin n → ℝ), ThreeVectorRademacher.IsUnitBall v₁ ∧ ThreeVectorRademacher.IsUnitBall v₂ ∧ ThreeVectorRademacher.IsUnitBall v₃ ∧ ThreeVectorRademacher.radMaxThree v₁ v₂ v₃ = (1 + √2) / 2",
       "statement_sha256": "540122e1b8cbe58594b0c63dbc3bb312a8e32a2c7178c34ab37a674d24ed604b"
+    },
+    {
+      "name": "ThreeVectorRademacher.rademacher_max_three_sharp_hybrid",
+      "statement": "∀ (n : ℕ), 2 ≤ n → ThreeVectorRademacher.IsUnitBall (ThreeVectorRademacher.hybridV1 n) ∧ ThreeVectorRademacher.IsUnitBall (ThreeVectorRademacher.hybridV2 n) ∧ ThreeVectorRademacher.IsUnitBall (ThreeVectorRademacher.hybridV3 n) ∧ ThreeVectorRademacher.radMaxThree (ThreeVectorRademacher.hybridV1 n) (ThreeVectorRademacher.hybridV2 n) (ThreeVectorRademacher.hybridV3 n) = (1 + √2) / 2",
+      "statement_sha256": "becdce281bf7e64b5c10308aa5fd32948c060d76d45dd93048c13819300b04af"
     },
     {
       "name": "ThreeVectorRademacher.strict_necessity_unit_ball",

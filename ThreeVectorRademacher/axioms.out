@@ -6,6 +6,12 @@ ThreeVectorRademacher.sign : Bool → ℝ
 'ThreeVectorRademacher.radMaxThree' depends on axioms: [propext, Classical.choice, Quot.sound]
 @ThreeVectorRademacher.radHinge : {n : ℕ} → (Fin n → ℝ) → ℝ
 'ThreeVectorRademacher.radHinge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ThreeVectorRademacher.hybridV1 : (n : ℕ) → Fin n → ℝ
+'ThreeVectorRademacher.hybridV1' depends on axioms: [propext, Classical.choice, Quot.sound]
+ThreeVectorRademacher.hybridV2 : (n : ℕ) → Fin n → ℝ
+'ThreeVectorRademacher.hybridV2' depends on axioms: [propext, Classical.choice, Quot.sound]
+ThreeVectorRademacher.hybridV3 : (n : ℕ) → Fin n → ℝ
+'ThreeVectorRademacher.hybridV3' depends on axioms: [propext, Classical.choice, Quot.sound]
 ThreeVectorRademacher.rademacher_max_three_le : ∀ (n : ℕ),
   1 ≤ n →
     ∀ (v₁ v₂ v₃ : Fin n → ℝ),
@@ -23,6 +29,15 @@ ThreeVectorRademacher.rademacher_max_three_sharp_all_n : ∀ (n : ℕ),
         ThreeVectorRademacher.IsUnitBall v₂ ∧
           ThreeVectorRademacher.IsUnitBall v₃ ∧ ThreeVectorRademacher.radMaxThree v₁ v₂ v₃ = (1 + √2) / 2
 'ThreeVectorRademacher.rademacher_max_three_sharp_all_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+ThreeVectorRademacher.rademacher_max_three_sharp_hybrid : ∀ (n : ℕ),
+  2 ≤ n →
+    ThreeVectorRademacher.IsUnitBall (ThreeVectorRademacher.hybridV1 n) ∧
+      ThreeVectorRademacher.IsUnitBall (ThreeVectorRademacher.hybridV2 n) ∧
+        ThreeVectorRademacher.IsUnitBall (ThreeVectorRademacher.hybridV3 n) ∧
+          ThreeVectorRademacher.radMaxThree (ThreeVectorRademacher.hybridV1 n) (ThreeVectorRademacher.hybridV2 n)
+              (ThreeVectorRademacher.hybridV3 n) =
+            (1 + √2) / 2
+'ThreeVectorRademacher.rademacher_max_three_sharp_hybrid' depends on axioms: [propext, Classical.choice, Quot.sound]
 ThreeVectorRademacher.rademacher_max_three_n2_exact : ∀ (v₁ v₂ v₃ : Fin 2 → ℝ),
   ThreeVectorRademacher.IsUnitBall v₁ →
     ThreeVectorRademacher.IsUnitBall v₂ →

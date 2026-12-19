@@ -13,11 +13,13 @@ public import Mathlib.Data.Fintype.Pi
 # Palomar Challenge: Sharp `(1 + √2) / 2` Three-Vector Finite-Class Rademacher Complexity Bound
 
 Standalone Palomar Comparator specification (`comparator.json`) for
-`ThreeVectorRademacher`. Exposes four tactic-free public definitions
-(`sign`, `IsUnitBall`, `radMaxThree`, `radHinge`) and all 6 compared
+`ThreeVectorRademacher`. Exposes seven tactic-free public definitions
+(`sign`, `IsUnitBall`, `radMaxThree`, `radHinge`, and the named sharpness
+witness `hybridV1`, `hybridV2`, `hybridV3`) and all 7 compared
 theorem statements (the sharp `(1 + √2) / 2` three-vector Rademacher
 bound, the sharp single-vector shifted-hinge theorem `radHinge v ≤ (√2 - 1) / 2`,
-universal exact attainment for all `n ≥ 2`, direct dimension-`2` exactness,
+universal exact attainment for all `n ≥ 2` (existentially and by the named
+witness), direct dimension-`2` exactness,
 failure of the bound for every `n ≥ 1` and radius `R > (1 + √2) / 2`, and a
 6-state equiprobable mean-zero unit-variance triple attaining expected maximum
 `√(3 / 2) > (1 + √2) / 2` (joint sign symmetry is a property of the displayed
@@ -53,6 +55,18 @@ noncomputable def radHinge {n : ℕ} (v : Fin n → ℝ) : ℝ :=
   (1 / (2 : ℝ) ^ n) *
     ∑ ε : Fin n → Bool, max ((∑ i : Fin n, sign (ε i) * v i) - (2 - Real.sqrt 2)) 0
 
+/-- First vector of the sharpness witness in `ℝⁿ`: `v₁ = (1/√2, 1/√2, 0, …, 0)`. -/
+noncomputable def hybridV1 (n : ℕ) : Fin n → ℝ :=
+  fun i => if i.val = 0 then 1 / Real.sqrt 2 else if i.val = 1 then 1 / Real.sqrt 2 else 0
+
+/-- Second vector of the sharpness witness in `ℝⁿ`: `v₂ = (1/√2, -1/√2, 0, …, 0)`. -/
+noncomputable def hybridV2 (n : ℕ) : Fin n → ℝ :=
+  fun i => if i.val = 0 then 1 / Real.sqrt 2 else if i.val = 1 then -(1 / Real.sqrt 2) else 0
+
+/-- Third vector of the sharpness witness in `ℝⁿ`: `v₃ = (-1, 0, …, 0)`. -/
+def hybridV3 (n : ℕ) : Fin n → ℝ :=
+  fun i => if i.val = 0 then -1 else 0
+
 /-- Main theorem: for every `n ≥ 1` and every three vectors in the closed Euclidean unit ball,
 the three-vector finite-class Rademacher complexity is at most `(1 + √2) / 2`. -/
 theorem rademacher_max_three_le
@@ -75,6 +89,15 @@ theorem rademacher_max_three_sharp_all_n (n : ℕ) (hn : 2 ≤ n) :
     ∃ v₁ v₂ v₃ : Fin n → ℝ,
       IsUnitBall v₁ ∧ IsUnitBall v₂ ∧ IsUnitBall v₃ ∧
       radMaxThree v₁ v₂ v₃ = (1 + Real.sqrt 2) / 2 := by
+  sorry
+
+/-- Universal exact attainment by the named witness: for all `n ≥ 2` the three vectors
+`hybridV1 n = (1/√2, 1/√2, 0, …)`, `hybridV2 n = (1/√2, -1/√2, 0, …)` and
+`hybridV3 n = (-1, 0, …)` lie in the closed unit ball of `ℝⁿ` and achieve
+`radMaxThree = (1 + √2) / 2`. -/
+theorem rademacher_max_three_sharp_hybrid (n : ℕ) (hn : 2 ≤ n) :
+    IsUnitBall (hybridV1 n) ∧ IsUnitBall (hybridV2 n) ∧ IsUnitBall (hybridV3 n) ∧
+    radMaxThree (hybridV1 n) (hybridV2 n) (hybridV3 n) = (1 + Real.sqrt 2) / 2 := by
   sorry
 
 /-- Complete direct proof in dimension `n = 2` for all unit-ball triples. -/

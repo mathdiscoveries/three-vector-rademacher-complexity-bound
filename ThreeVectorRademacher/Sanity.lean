@@ -13,10 +13,11 @@ import Mathlib.Tactic
 # Kernel-Checked Hypothesis-Satisfiability Witnesses and Definition Tests (`ThreeVectorRademacher.Sanity`)
 
 Provides:
-1. Affirmative and negative tests for all 4 public definitions in `Challenge.lean`
-   (`sign`, `IsUnitBall`, `radMaxThree`, `radHinge`);
+1. Affirmative and negative tests for all 7 public definitions in `Challenge.lean`
+   (`sign`, `IsUnitBall`, `radMaxThree`, `radHinge`, `hybridV1`,
+   `hybridV2`, `hybridV3`);
 2. Constructive hypothesis-satisfiability witnesses (`∃ ..., True`) for every binder-bearing compared
-   theorem in `Challenge.lean` (all 5 binder-bearing theorems of the 6 compared theorems;
+   theorem in `Challenge.lean` (all 6 binder-bearing theorems of the 7 compared theorems;
    `non_rademacher_symmetric_obstruction` is a zero-leading-binder closed proposition).
 
 Zero `sorry`, zero `native_decide`, standard axioms only.
@@ -29,7 +30,7 @@ namespace ThreeVectorRademacher.Sanity
 
 open ThreeVectorRademacher
 
-/-! ## 1. Affirmative & Negative Definition Tests (All 4 Public Definitions) -/
+/-! ## 1. Affirmative & Negative Definition Tests (All 7 Public Definitions) -/
 
 -- 1. sign
 theorem sign_pos : sign true = 1 := rfl
@@ -91,7 +92,33 @@ theorem radHinge_neg :
   rw [hsum]
   linarith
 
-/-! ## 2. Hypothesis-Satisfiability Witnesses for All 5 Binder-Bearing Compared Theorems -/
+-- 5. hybridV1
+theorem hybridV1_pos : hybridV1 3 2 = 0 := by
+  simp [hybridV1]
+
+theorem hybridV1_neg : hybridV1 3 0 ≠ 0 := by
+  simp [hybridV1]
+
+-- 6. hybridV2
+theorem hybridV2_pos : hybridV2 3 2 = 0 := by
+  simp [hybridV2]
+
+theorem hybridV2_neg : hybridV2 3 1 ≠ hybridV1 3 1 := by
+  have hpos : (0 : ℝ) < 1 / Real.sqrt 2 :=
+    div_pos one_pos (Real.sqrt_pos.mpr (by norm_num))
+  rw [show hybridV2 3 1 = -(1 / Real.sqrt 2) by simp [hybridV2],
+    show hybridV1 3 1 = 1 / Real.sqrt 2 by simp [hybridV1]]
+  intro h
+  linarith
+
+-- 7. hybridV3
+theorem hybridV3_pos : hybridV3 2 0 = -1 := by
+  simp [hybridV3]
+
+theorem hybridV3_neg : hybridV3 2 1 ≠ -1 := by
+  simp [hybridV3]
+
+/-! ## 2. Hypothesis-Satisfiability Witnesses for All 6 Binder-Bearing Compared Theorems -/
 
 -- [C01] rademacher_max_three_le
 theorem rademacher_max_three_le_nonvacuous :
@@ -122,5 +149,10 @@ theorem strict_necessity_unit_ball_nonvacuous :
     ∃ (n : ℕ) (_ : 1 ≤ n) (R : ℝ) (_ : (1 + Real.sqrt 2) / 2 < R), True := by
   refine ⟨1, le_rfl, 2, ?_, trivial⟩
   nlinarith [Real.sq_sqrt (show (0 : ℝ) ≤ 2 by norm_num), Real.sqrt_nonneg 2]
+
+-- [C07] rademacher_max_three_sharp_hybrid
+theorem rademacher_max_three_sharp_hybrid_nonvacuous :
+    ∃ (n : ℕ) (_ : 2 ≤ n), True :=
+  ⟨2, le_rfl, trivial⟩
 
 end ThreeVectorRademacher.Sanity

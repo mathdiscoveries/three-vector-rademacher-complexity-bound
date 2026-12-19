@@ -17,6 +17,7 @@ Tactic-free public definitions matching `Challenge.lean` verbatim:
 - `IsUnitBall`: closed Euclidean unit ball `∑ i, (v i)^2 ≤ 1`.
 - `radMaxThree`: three-vector finite-class Rademacher complexity.
 - `radHinge`: single-vector shifted Rademacher hinge at `t* = 2 - √2`.
+- `hybridV1`, `hybridV2`, `hybridV3`: the named sharpness witness vectors in `ℝⁿ`.
 
 Generated and checked by AI systems.
 -/
@@ -45,5 +46,17 @@ noncomputable def radMaxThree {n : ℕ} (v₁ v₂ v₃ : Fin n → ℝ) : ℝ :
 noncomputable def radHinge {n : ℕ} (v : Fin n → ℝ) : ℝ :=
   (1 / (2 : ℝ) ^ n) *
     ∑ ε : Fin n → Bool, max ((∑ i : Fin n, sign (ε i) * v i) - (2 - Real.sqrt 2)) 0
+
+/-- First vector of the sharpness witness in `ℝⁿ`: `v₁ = (1/√2, 1/√2, 0, …, 0)`. -/
+noncomputable def hybridV1 (n : ℕ) : Fin n → ℝ :=
+  fun i => if i.val = 0 then 1 / Real.sqrt 2 else if i.val = 1 then 1 / Real.sqrt 2 else 0
+
+/-- Second vector of the sharpness witness in `ℝⁿ`: `v₂ = (1/√2, -1/√2, 0, …, 0)`. -/
+noncomputable def hybridV2 (n : ℕ) : Fin n → ℝ :=
+  fun i => if i.val = 0 then 1 / Real.sqrt 2 else if i.val = 1 then -(1 / Real.sqrt 2) else 0
+
+/-- Third vector of the sharpness witness in `ℝⁿ`: `v₃ = (-1, 0, …, 0)`. -/
+def hybridV3 (n : ℕ) : Fin n → ℝ :=
+  fun i => if i.val = 0 then -1 else 0
 
 end ThreeVectorRademacher

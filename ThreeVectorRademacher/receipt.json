@@ -1,12 +1,72 @@
 {
   "status": "PASS",
   "verify_file": "ThreeVectorRademacher/Verify.lean",
-  "print_axioms_statements": 10,
+  "print_axioms_statements": 14,
   "kernel_bound": true,
   "spec_footguns": [
     {
       "file": "Challenge.lean",
-      "line": 111,
+      "line": 60,
+      "kind": "division_operator",
+      "declaration": "ThreeVectorRademacher.hybridV1",
+      "snippet": "fun i => if i.val = 0 then 1 / Real.sqrt 2 else if i.val = 1 then 1 / Real.sqrt 2 else 0",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 60,
+      "kind": "junk_value_api",
+      "declaration": "ThreeVectorRademacher.hybridV1",
+      "api": "Real.sqrt",
+      "snippet": "fun i => if i.val = 0 then 1 / Real.sqrt 2 else if i.val = 1 then 1 / Real.sqrt 2 else 0",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 64,
+      "kind": "division_operator",
+      "declaration": "ThreeVectorRademacher.hybridV2",
+      "snippet": "fun i => if i.val = 0 then 1 / Real.sqrt 2 else if i.val = 1 then -(1 / Real.sqrt 2) else 0",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 64,
+      "kind": "junk_value_api",
+      "declaration": "ThreeVectorRademacher.hybridV2",
+      "api": "Real.sqrt",
+      "snippet": "fun i => if i.val = 0 then 1 / Real.sqrt 2 else if i.val = 1 then -(1 / Real.sqrt 2) else 0",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 134,
       "kind": "division_operator",
       "declaration": "ThreeVectorRademacher.non_rademacher_symmetric_obstruction",
       "snippet": "(∀ j : Fin 3, ((1 : ℝ) / 6) * ∑ ω : Fin 6, Z ω j = 0) ∧",
@@ -21,7 +81,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 113,
+      "line": 136,
       "kind": "junk_value_api",
       "declaration": "ThreeVectorRademacher.non_rademacher_symmetric_obstruction",
       "api": "Real.sqrt",
@@ -36,7 +96,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 53,
+      "line": 55,
       "kind": "division_operator",
       "declaration": "ThreeVectorRademacher.radHinge",
       "snippet": "(1 / (2 : ℝ) ^ n) *",
@@ -51,7 +111,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 54,
+      "line": 56,
       "kind": "junk_value_api",
       "declaration": "ThreeVectorRademacher.radHinge",
       "api": "Real.sqrt",
@@ -66,7 +126,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 54,
+      "line": 56,
       "kind": "nat_truncating_sub",
       "declaration": "ThreeVectorRademacher.radHinge",
       "snippet": "∑ ε : Fin n → Bool, max ((∑ i : Fin n, sign (ε i) * v i) - (2 - Real.sqrt 2)) 0",
@@ -77,7 +137,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 45,
+      "line": 47,
       "kind": "division_operator",
       "declaration": "ThreeVectorRademacher.radMaxThree",
       "snippet": "(1 / (2 : ℝ) ^ n) *",
@@ -92,7 +152,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 69,
+      "line": 83,
       "kind": "division_operator",
       "declaration": "ThreeVectorRademacher.rademacher_hinge_le",
       "snippet": "radHinge v ≤ (Real.sqrt 2 - 1) / 2",
@@ -107,7 +167,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 69,
+      "line": 83,
       "kind": "junk_value_api",
       "declaration": "ThreeVectorRademacher.rademacher_hinge_le",
       "api": "Real.sqrt",
@@ -122,7 +182,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 69,
+      "line": 83,
       "kind": "nat_truncating_sub",
       "declaration": "ThreeVectorRademacher.rademacher_hinge_le",
       "snippet": "radHinge v ≤ (Real.sqrt 2 - 1) / 2",
@@ -133,7 +193,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 62,
+      "line": 76,
       "kind": "division_operator",
       "declaration": "ThreeVectorRademacher.rademacher_max_three_le",
       "snippet": "radMaxThree v₁ v₂ v₃ ≤ (1 + Real.sqrt 2) / 2",
@@ -148,7 +208,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 62,
+      "line": 76,
       "kind": "junk_value_api",
       "declaration": "ThreeVectorRademacher.rademacher_max_three_le",
       "api": "Real.sqrt",
@@ -163,7 +223,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 84,
+      "line": 107,
       "kind": "division_operator",
       "declaration": "ThreeVectorRademacher.rademacher_max_three_n2_exact",
       "snippet": "radMaxThree v₁ v₂ v₃ ≤ (1 + Real.sqrt 2) / 2",
@@ -178,7 +238,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 84,
+      "line": 107,
       "kind": "junk_value_api",
       "declaration": "ThreeVectorRademacher.rademacher_max_three_n2_exact",
       "api": "Real.sqrt",
@@ -193,7 +253,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 77,
+      "line": 91,
       "kind": "division_operator",
       "declaration": "ThreeVectorRademacher.rademacher_max_three_sharp_all_n",
       "snippet": "radMaxThree v₁ v₂ v₃ = (1 + Real.sqrt 2) / 2",
@@ -208,7 +268,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 77,
+      "line": 91,
       "kind": "junk_value_api",
       "declaration": "ThreeVectorRademacher.rademacher_max_three_sharp_all_n",
       "api": "Real.sqrt",
@@ -223,7 +283,37 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 93,
+      "line": 100,
+      "kind": "division_operator",
+      "declaration": "ThreeVectorRademacher.rademacher_max_three_sharp_hybrid",
+      "snippet": "radMaxThree (hybridV1 n) (hybridV2 n) (hybridV3 n) = (1 + Real.sqrt 2) / 2",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 100,
+      "kind": "junk_value_api",
+      "declaration": "ThreeVectorRademacher.rademacher_max_three_sharp_hybrid",
+      "api": "Real.sqrt",
+      "snippet": "radMaxThree (hybridV1 n) (hybridV2 n) (hybridV3 n) = (1 + Real.sqrt 2) / 2",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 116,
       "kind": "division_operator",
       "declaration": "ThreeVectorRademacher.strict_necessity_unit_ball",
       "snippet": "(hR : (1 + Real.sqrt 2) / 2 < R) :",
@@ -238,7 +328,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 93,
+      "line": 116,
       "kind": "junk_value_api",
       "declaration": "ThreeVectorRademacher.strict_necessity_unit_ball",
       "api": "Real.sqrt",
@@ -258,11 +348,11 @@
     "schema_version": 2,
     "strict": true,
     "kernel_bound": true,
-    "total_claims": 6,
-    "exact_lean_claims": 6,
+    "total_claims": 7,
+    "exact_lean_claims": 7,
     "lean_coverage_pct": 100.0,
     "counts_by_fidelity": {
-      "exact": 6,
+      "exact": 7,
       "weaker": 0,
       "different": 0,
       "unformalized": 0
@@ -273,19 +363,19 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "ThreeVectorRademacher/Sanity.lean",
   "source_files": 5,
-  "sources_sha256": "510d54d467be1bc604d1dc066cfd24a7ff9a779b0db38c49e18ed1de755dc976",
+  "sources_sha256": "53132180d94350091da002a792a63fd7be3cc0463d6e8ce9940b66cd6ed56f10",
   "per_file_sha256": {
     "ThreeVectorRademacher.lean": "06d63b6ca8e42b7960528919a57eb6d7e10c685b35f8f270609e26432b76d33c",
-    "ThreeVectorRademacher/Basic.lean": "af8b77c0f1bdaecd872dd4edeab9caba580ae32d005e8ea5259a99e2f0da61af",
-    "ThreeVectorRademacher/Defs.lean": "eeb48f6519c9b63f1658ef7af232d42d373f52682203e5afd15e6ed4b4850cc4",
-    "ThreeVectorRademacher/Sanity.lean": "4b062917ddec0a1cf6cfaadeb69ae085372c6e7aa9f708c3203b01175d26cbc9",
-    "ThreeVectorRademacher/Verify.lean": "0fdb68571e257455ea50e4a43f7eb31a660e27cb786ed9d51e1f1cd43e0622a9"
+    "ThreeVectorRademacher/Basic.lean": "79a9679797bf668262b7b21eb24638021f43e88a52522ed2b7aa616d9d5f7829",
+    "ThreeVectorRademacher/Defs.lean": "f6782b3db004ef3d3998b3b6102b4e8aaa13ed1987ce75dcd9f57036cc571c17",
+    "ThreeVectorRademacher/Sanity.lean": "23f93a21cafccf3bea0c840bb0c84408e08b232aef8a1ff08ac8c474bd4dcb2e",
+    "ThreeVectorRademacher/Verify.lean": "d6c569c1eec1eb34b13c73ac5ff5325029873d7818e5a1c79f957161a8798b54"
   },
   "inputs_sha256": {
-    "ThreeVectorRademacher/Verify.lean": "0fdb68571e257455ea50e4a43f7eb31a660e27cb786ed9d51e1f1cd43e0622a9",
+    "ThreeVectorRademacher/Verify.lean": "d6c569c1eec1eb34b13c73ac5ff5325029873d7818e5a1c79f957161a8798b54",
     "ThreeVectorRademacher.lean": "06d63b6ca8e42b7960528919a57eb6d7e10c685b35f8f270609e26432b76d33c",
-    "ThreeVectorRademacher/Basic.lean": "af8b77c0f1bdaecd872dd4edeab9caba580ae32d005e8ea5259a99e2f0da61af",
-    "ThreeVectorRademacher/Defs.lean": "eeb48f6519c9b63f1658ef7af232d42d373f52682203e5afd15e6ed4b4850cc4",
+    "ThreeVectorRademacher/Basic.lean": "79a9679797bf668262b7b21eb24638021f43e88a52522ed2b7aa616d9d5f7829",
+    "ThreeVectorRademacher/Defs.lean": "f6782b3db004ef3d3998b3b6102b4e8aaa13ed1987ce75dcd9f57036cc571c17",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
     "lake-manifest.json": "0890cdb36e260fd88245a84b1c022e4acf8892cdb761e393dd68e57328ced5c8"
   },
@@ -299,8 +389,8 @@
       "unclosed_string": false
     },
     "ThreeVectorRademacher/Basic.lean": {
-      "code_sha256": "a78f5ae091279bd7bb1a58cd896be0554c928ff87a081aa8c5d585de08ec2532",
-      "code_lines": 912,
+      "code_sha256": "06f02deba8ad0d46c8be76817a7a3141a0cbf42c4de2945b19b1235bc97d7b80",
+      "code_lines": 906,
       "doc_slots": [
         [
           6,
@@ -343,22 +433,27 @@
           "mod_doc"
         ],
         [
-          713,
+          656,
           false,
           "decl_doc"
         ],
         [
-          747,
+          707,
           false,
           "decl_doc"
         ],
         [
-          816,
+          741,
           false,
           "decl_doc"
         ],
         [
-          867,
+          810,
+          false,
+          "decl_doc"
+        ],
+        [
+          861,
           false,
           "decl_doc"
         ]
@@ -368,8 +463,8 @@
       "unclosed_string": false
     },
     "ThreeVectorRademacher/Defs.lean": {
-      "code_sha256": "81322d3df2e541072b2650909f7ae53232db34a8a74ed43c198ed4f47b9e567e",
-      "code_lines": 18,
+      "code_sha256": "77343df1b1f767bce4f6745f57039a15a77608b062bc21286caef09c96180568",
+      "code_lines": 24,
       "doc_slots": [
         [
           4,
@@ -395,6 +490,21 @@
           14,
           false,
           "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
         ]
       ],
       "has_guard_msgs": false,
@@ -402,8 +512,8 @@
       "unclosed_string": false
     },
     "ThreeVectorRademacher/Sanity.lean": {
-      "code_sha256": "41df2714f11da6d8f35d387c37f2a46d21d563070179fb104b315984dd560b86",
-      "code_lines": 75,
+      "code_sha256": "05537515d765ce15ce852aecd0f68e15f89fe878fe04ea3e3f84b5f9ace1a130",
+      "code_lines": 95,
       "doc_slots": [
         [
           3,
@@ -416,7 +526,7 @@
           "mod_doc"
         ],
         [
-          54,
+          71,
           false,
           "mod_doc"
         ]
@@ -426,8 +536,8 @@
       "unclosed_string": false
     },
     "ThreeVectorRademacher/Verify.lean": {
-      "code_sha256": "a2e1ce480ec67c1f2b2ba7cb572f1fcd1f7ba199caa0507de5b4dea3aafaa3fe",
-      "code_lines": 22,
+      "code_sha256": "6c94f5f353ccd7d262ac660a542b2c1da43064f64e98ab4de2c306e163fde183",
+      "code_lines": 30,
       "doc_slots": [
         [
           2,
@@ -454,27 +564,34 @@
     "file": "Sanity.lean",
     "spec_file": "Challenge.lean",
     "theorems": [
+      "ThreeVectorRademacher.Sanity.hybridV1_pos",
+      "ThreeVectorRademacher.Sanity.hybridV2_pos",
       "ThreeVectorRademacher.Sanity.sign_neg",
+      "ThreeVectorRademacher.Sanity.hybridV3_pos",
       "ThreeVectorRademacher.Sanity.rademacher_hinge_le_nonvacuous",
+      "ThreeVectorRademacher.Sanity.hybridV3_neg",
       "ThreeVectorRademacher.Sanity.sign_pos",
       "ThreeVectorRademacher.Sanity.radMaxThree_pos",
       "ThreeVectorRademacher.Sanity.radHinge_neg",
       "ThreeVectorRademacher.Sanity.radMaxThree_neg",
+      "ThreeVectorRademacher.Sanity.hybridV2_neg",
+      "ThreeVectorRademacher.Sanity.rademacher_max_three_sharp_hybrid_nonvacuous",
       "ThreeVectorRademacher.Sanity.rademacher_max_three_le_nonvacuous",
       "ThreeVectorRademacher.Sanity.isUnitBall_neg",
       "ThreeVectorRademacher.Sanity.rademacher_max_three_n2_exact_nonvacuous",
+      "ThreeVectorRademacher.Sanity.hybridV1_neg",
       "ThreeVectorRademacher.Sanity.radHinge_pos",
       "ThreeVectorRademacher.Sanity.rademacher_max_three_sharp_all_n_nonvacuous",
       "ThreeVectorRademacher.Sanity.strict_necessity_unit_ball_nonvacuous",
       "ThreeVectorRademacher.Sanity.isUnitBall_pos"
     ],
-    "nonvacuous_witnesses": 5,
-    "positive_tests": 4,
-    "negative_tests": 4,
+    "nonvacuous_witnesses": 6,
+    "positive_tests": 7,
+    "negative_tests": 7,
     "errors": []
   },
-  "declarations_verified": 10,
-  "axioms_stdout_sha256": "2b15457868a666bbaab052167f4f3511b793c4b69ba5367fd4fe19318ca3e579",
+  "declarations_verified": 14,
+  "axioms_stdout_sha256": "758f24f3f915f0cd67f6992e6c7c0006fdd4c5dd3adccb063ddebe0770c6fd15",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -482,16 +599,23 @@
       "ThreeVectorRademacher.IsUnitBall": "{n : Nat} → (Fin n → Real) → Prop",
       "ThreeVectorRademacher.radMaxThree": "{n : Nat} → (Fin n → Real) → (Fin n → Real) → (Fin n → Real) → Real",
       "ThreeVectorRademacher.radHinge": "{n : Nat} → (Fin n → Real) → Real",
+      "ThreeVectorRademacher.hybridV1": "(n : Nat) → Fin n → Real",
+      "ThreeVectorRademacher.hybridV2": "(n : Nat) → Fin n → Real",
+      "ThreeVectorRademacher.hybridV3": "(n : Nat) → Fin n → Real",
       "ThreeVectorRademacher.rademacher_max_three_le": "∀ (n : Nat),   instLENat.le 1 n →     ∀ (v₁ v₂ v₃ : Fin n → Real),       ThreeVectorRademacher.IsUnitBall v₁ →         ThreeVectorRademacher.IsUnitBall v₂ →           ThreeVectorRademacher.IsUnitBall v₃ →             Real.instLE.le (ThreeVectorRademacher.radMaxThree v₁ v₂ v₃)               (instHDiv.hDiv (instHAdd.hAdd 1 (Real.sqrt 2)) 2)",
       "ThreeVectorRademacher.rademacher_hinge_le": "∀ (n : Nat) (v : Fin n → Real),   ThreeVectorRademacher.IsUnitBall v →     Real.instLE.le (ThreeVectorRademacher.radHinge v) (instHDiv.hDiv (instHSub.hSub (Real.sqrt 2) 1) 2)",
       "ThreeVectorRademacher.rademacher_max_three_sharp_all_n": "∀ (n : Nat),   instLENat.le 2 n →     Exists fun v₁ =>       Exists fun v₂ =>         Exists fun v₃ =>           And (ThreeVectorRademacher.IsUnitBall v₁)             (And (ThreeVectorRademacher.IsUnitBall v₂)               (And (ThreeVectorRademacher.IsUnitBall v₃)                 (Eq (ThreeVectorRademacher.radMaxThree v₁ v₂ v₃) (instHDiv.hDiv (instHAdd.hAdd 1 (Real.sqrt 2)) 2))))",
+      "ThreeVectorRademacher.rademacher_max_three_sharp_hybrid": "∀ (n : Nat),   instLENat.le 2 n →     And (ThreeVectorRademacher.IsUnitBall (ThreeVectorRademacher.hybridV1 n))       (And (ThreeVectorRademacher.IsUnitBall (ThreeVectorRademacher.hybridV2 n))         (And (ThreeVectorRademacher.IsUnitBall (ThreeVectorRademacher.hybridV3 n))           (Eq             (ThreeVectorRademacher.radMaxThree (ThreeVectorRademacher.hybridV1 n) (ThreeVectorRademacher.hybridV2 n)               (ThreeVectorRademacher.hybridV3 n))             (instHDiv.hDiv (instHAdd.hAdd 1 (Real.sqrt 2)) 2))))",
       "ThreeVectorRademacher.rademacher_max_three_n2_exact": "∀ (v₁ v₂ v₃ : Fin 2 → Real),   ThreeVectorRademacher.IsUnitBall v₁ →     ThreeVectorRademacher.IsUnitBall v₂ →       ThreeVectorRademacher.IsUnitBall v₃ →         Real.instLE.le (ThreeVectorRademacher.radMaxThree v₁ v₂ v₃) (instHDiv.hDiv (instHAdd.hAdd 1 (Real.sqrt 2)) 2)",
       "ThreeVectorRademacher.strict_necessity_unit_ball": "∀ (n : Nat),   instLENat.le 1 n →     ∀ (R : Real),       Real.instLT.lt (instHDiv.hDiv (instHAdd.hAdd 1 (Real.sqrt 2)) 2) R →         Exists fun v₁ =>           Exists fun v₂ =>             Exists fun v₃ =>               And (Eq (Finset.univ.sum fun i => instHPow.hPow (v₁ i) 2) (instHPow.hPow R 2))                 (And (Eq (Finset.univ.sum fun i => instHPow.hPow (v₂ i) 2) (instHPow.hPow R 2))                   (And (Eq (Finset.univ.sum fun i => instHPow.hPow (v₃ i) 2) 0)                     (Real.instLT.lt (instHDiv.hDiv (instHAdd.hAdd 1 (Real.sqrt 2)) 2)                       (ThreeVectorRademacher.radMaxThree v₁ v₂ v₃))))",
       "ThreeVectorRademacher.non_rademacher_symmetric_obstruction": "Exists fun Z =>   And (∀ (j : Fin 3), Eq (instHMul.hMul (1 / 6) (Finset.univ.sum fun ω => Z ω j)) 0)     (And (∀ (j : Fin 3), Eq (instHMul.hMul (1 / 6) (Finset.univ.sum fun ω => instHPow.hPow (Z ω j) 2)) 1)       (And         (Eq           (instHMul.hMul (1 / 6) (Finset.univ.sum fun ω => Real.instMax.max (Real.instMax.max (Z ω 0) (Z ω 1)) (Z ω 2)))           (3 / 2).sqrt)         (Real.instLT.lt (instHDiv.hDiv (instHAdd.hAdd 1 (Real.sqrt 2)) 2) (3 / 2).sqrt)))"
     },
+    "verify_axiom_queries_count": 14,
     "trusted_definition_surface": [],
     "custom_definition_count": 0,
-    "spec_comparator_checked": 10,
+    "spec_comparator_checked": 14,
+    "spec_comparator_theorems_checked": 7,
+    "spec_comparator_definitions_checked": 7,
     "spec_mismatches": []
   },
   "kernel_fidelity": {
@@ -502,6 +626,7 @@
       "ThreeVectorRademacher.rademacher_max_three_le": "∀ (n : ℕ), 1 ≤ n → ∀ (v₁ v₂ v₃ : Fin n → ℝ), ThreeVectorRademacher.IsUnitBall v₁ → ThreeVectorRademacher.IsUnitBall v₂ → ThreeVectorRademacher.IsUnitBall v₃ → ThreeVectorRademacher.radMaxThree v₁ v₂ v₃ ≤ (1 + √2) / 2",
       "ThreeVectorRademacher.rademacher_hinge_le": "∀ (n : ℕ) (v : Fin n → ℝ), ThreeVectorRademacher.IsUnitBall v → ThreeVectorRademacher.radHinge v ≤ (√2 - 1) / 2",
       "ThreeVectorRademacher.rademacher_max_three_sharp_all_n": "∀ (n : ℕ), 2 ≤ n → ∃ (v₁ : Fin n → ℝ) (v₂ : Fin n → ℝ) (v₃ : Fin n → ℝ), ThreeVectorRademacher.IsUnitBall v₁ ∧ ThreeVectorRademacher.IsUnitBall v₂ ∧ ThreeVectorRademacher.IsUnitBall v₃ ∧ ThreeVectorRademacher.radMaxThree v₁ v₂ v₃ = (1 + √2) / 2",
+      "ThreeVectorRademacher.rademacher_max_three_sharp_hybrid": "∀ (n : ℕ), 2 ≤ n → ThreeVectorRademacher.IsUnitBall (ThreeVectorRademacher.hybridV1 n) ∧ ThreeVectorRademacher.IsUnitBall (ThreeVectorRademacher.hybridV2 n) ∧ ThreeVectorRademacher.IsUnitBall (ThreeVectorRademacher.hybridV3 n) ∧ ThreeVectorRademacher.radMaxThree (ThreeVectorRademacher.hybridV1 n) (ThreeVectorRademacher.hybridV2 n) (ThreeVectorRademacher.hybridV3 n) = (1 + √2) / 2",
       "ThreeVectorRademacher.rademacher_max_three_n2_exact": "∀ (v₁ v₂ v₃ : Fin 2 → ℝ), ThreeVectorRademacher.IsUnitBall v₁ → ThreeVectorRademacher.IsUnitBall v₂ → ThreeVectorRademacher.IsUnitBall v₃ → ThreeVectorRademacher.radMaxThree v₁ v₂ v₃ ≤ (1 + √2) / 2",
       "ThreeVectorRademacher.strict_necessity_unit_ball": "∀ (n : ℕ), 1 ≤ n → ∀ (R : ℝ), (1 + √2) / 2 < R → ∃ (v₁ : Fin n → ℝ) (v₂ : Fin n → ℝ) (v₃ : Fin n → ℝ), ∑ i : Fin n, v₁ i ^ 2 = R ^ 2 ∧ ∑ i : Fin n, v₂ i ^ 2 = R ^ 2 ∧ ∑ i : Fin n, v₃ i ^ 2 = 0 ∧ (1 + √2) / 2 < ThreeVectorRademacher.radMaxThree v₁ v₂ v₃",
       "ThreeVectorRademacher.non_rademacher_symmetric_obstruction": "∃ (Z : Fin 6 → Fin 3 → ℝ), (∀ (j : Fin 3), 1 / 6 * ∑ ω : Fin 6, Z ω j = 0) ∧ (∀ (j : Fin 3), 1 / 6 * ∑ ω : Fin 6, Z ω j ^ 2 = 1) ∧ 1 / 6 * ∑ ω : Fin 6, max (max (Z ω 0) (Z ω 1)) (Z ω 2) = √(3 / 2) ∧ (1 + √2) / 2 < √(3 / 2)"
@@ -510,6 +635,7 @@
       "ThreeVectorRademacher.rademacher_max_three_le": "3fc3816d40e7cefcc8ddbfc86914b1b92206c4a9e1f5ab39acb67955e7489221",
       "ThreeVectorRademacher.rademacher_hinge_le": "c8d6752be7ccfe83cb9f5099961ee1014f1aecfe951a8c0764d601d03709ae0c",
       "ThreeVectorRademacher.rademacher_max_three_sharp_all_n": "540122e1b8cbe58594b0c63dbc3bb312a8e32a2c7178c34ab37a674d24ed604b",
+      "ThreeVectorRademacher.rademacher_max_three_sharp_hybrid": "becdce281bf7e64b5c10308aa5fd32948c060d76d45dd93048c13819300b04af",
       "ThreeVectorRademacher.rademacher_max_three_n2_exact": "19e8e2bc13e3eb446b7a7c6ee333fa45392dc749477ba1eacf5036406d6e5ecd",
       "ThreeVectorRademacher.strict_necessity_unit_ball": "e0f5b5abc2bcb007d68691fff6f46b83a94a186e5ca8cbacc94ec66e62638388",
       "ThreeVectorRademacher.non_rademacher_symmetric_obstruction": "fdae5b77f2b5758a5e38be1a5e02091e61dd290e569623cb7f0284a9858440ed"
@@ -518,6 +644,7 @@
       "ThreeVectorRademacher.rademacher_max_three_le": 8,
       "ThreeVectorRademacher.rademacher_hinge_le": 3,
       "ThreeVectorRademacher.rademacher_max_three_sharp_all_n": 2,
+      "ThreeVectorRademacher.rademacher_max_three_sharp_hybrid": 2,
       "ThreeVectorRademacher.rademacher_max_three_n2_exact": 6,
       "ThreeVectorRademacher.strict_necessity_unit_ball": 4,
       "ThreeVectorRademacher.non_rademacher_symmetric_obstruction": 0
@@ -526,6 +653,7 @@
       "ThreeVectorRademacher.rademacher_max_three_le": "required",
       "ThreeVectorRademacher.rademacher_hinge_le": "required",
       "ThreeVectorRademacher.rademacher_max_three_sharp_all_n": "required",
+      "ThreeVectorRademacher.rademacher_max_three_sharp_hybrid": "required",
       "ThreeVectorRademacher.rademacher_max_three_n2_exact": "required",
       "ThreeVectorRademacher.strict_necessity_unit_ball": "required",
       "ThreeVectorRademacher.non_rademacher_symmetric_obstruction": "inapplicable"
@@ -534,6 +662,7 @@
       "ThreeVectorRademacher.rademacher_max_three_le": "∃ (n : ℕ) (_ : 1 ≤ n) (v₁ : Fin n → ℝ) (v₂ : Fin n → ℝ) (v₃ : Fin n → ℝ) (_ : ThreeVectorRademacher.IsUnitBall v₁) (_ : ThreeVectorRademacher.IsUnitBall v₂) (_ : ThreeVectorRademacher.IsUnitBall v₃), True",
       "ThreeVectorRademacher.rademacher_hinge_le": "∃ (n : ℕ) (v : Fin n → ℝ) (_ : ThreeVectorRademacher.IsUnitBall v), True",
       "ThreeVectorRademacher.rademacher_max_three_sharp_all_n": "∃ (n : ℕ) (_ : 2 ≤ n), True",
+      "ThreeVectorRademacher.rademacher_max_three_sharp_hybrid": "∃ (n : ℕ) (_ : 2 ≤ n), True",
       "ThreeVectorRademacher.rademacher_max_three_n2_exact": "∃ (v₁ : Fin 2 → ℝ) (v₂ : Fin 2 → ℝ) (v₃ : Fin 2 → ℝ) (_ : ThreeVectorRademacher.IsUnitBall v₁) (_ : ThreeVectorRademacher.IsUnitBall v₂) (_ : ThreeVectorRademacher.IsUnitBall v₃), True",
       "ThreeVectorRademacher.strict_necessity_unit_ball": "∃ (n : ℕ) (_ : 1 ≤ n) (R : ℝ) (_ : (1 + √2) / 2 < R), True",
       "ThreeVectorRademacher.non_rademacher_symmetric_obstruction": "True"
@@ -550,7 +679,12 @@
         "ThreeVectorRademacher.Sanity.rademacher_max_three_n2_exact_nonvacuous"
       ],
       "ThreeVectorRademacher.rademacher_max_three_sharp_all_n": [
-        "ThreeVectorRademacher.Sanity.rademacher_max_three_sharp_all_n_nonvacuous"
+        "ThreeVectorRademacher.Sanity.rademacher_max_three_sharp_all_n_nonvacuous",
+        "ThreeVectorRademacher.Sanity.rademacher_max_three_sharp_hybrid_nonvacuous"
+      ],
+      "ThreeVectorRademacher.rademacher_max_three_sharp_hybrid": [
+        "ThreeVectorRademacher.Sanity.rademacher_max_three_sharp_all_n_nonvacuous",
+        "ThreeVectorRademacher.Sanity.rademacher_max_three_sharp_hybrid_nonvacuous"
       ],
       "ThreeVectorRademacher.strict_necessity_unit_ball": [
         "ThreeVectorRademacher.Sanity.strict_necessity_unit_ball_nonvacuous"
@@ -560,15 +694,63 @@
       "ThreeVectorRademacher.radMaxThree",
       "ThreeVectorRademacher.sign",
       "ThreeVectorRademacher.IsUnitBall",
-      "ThreeVectorRademacher.radHinge"
+      "ThreeVectorRademacher.radHinge",
+      "ThreeVectorRademacher.hybridV3",
+      "ThreeVectorRademacher.hybridV2",
+      "ThreeVectorRademacher.hybridV1"
     ],
     "domain_model_surface": [
       "ThreeVectorRademacher.radMaxThree",
       "ThreeVectorRademacher.sign",
       "ThreeVectorRademacher.IsUnitBall",
-      "ThreeVectorRademacher.radHinge"
+      "ThreeVectorRademacher.radHinge",
+      "ThreeVectorRademacher.hybridV3",
+      "ThreeVectorRademacher.hybridV2",
+      "ThreeVectorRademacher.hybridV1"
     ],
     "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "ThreeVectorRademacher.hybridV1",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "ThreeVectorRademacher.hybridV1",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "ThreeVectorRademacher.hybridV2",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "ThreeVectorRademacher.hybridV2",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
       {
         "file": "Challenge",
         "line": null,
@@ -710,6 +892,27 @@
         "file": "Challenge",
         "line": null,
         "kind": "division_operator",
+        "declaration": "ThreeVectorRademacher.rademacher_max_three_sharp_hybrid",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "ThreeVectorRademacher.rademacher_max_three_sharp_hybrid",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
         "declaration": "ThreeVectorRademacher.strict_necessity_unit_ball",
         "details": [
           "HDiv.hDiv",
@@ -737,6 +940,34 @@
           "Quot.sound"
         ],
         "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ThreeVectorRademacher.hybridV1"
+        ],
+        "name": "ThreeVectorRademacher.Sanity.hybridV1_pos",
+        "statement": "ThreeVectorRademacher.hybridV1 3 2 = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ThreeVectorRademacher.hybridV2"
+        ],
+        "name": "ThreeVectorRademacher.Sanity.hybridV2_pos",
+        "statement": "ThreeVectorRademacher.hybridV2 3 2 = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
         "class": "negative",
         "constants": [
           "ThreeVectorRademacher.sign"
@@ -753,10 +984,38 @@
         "bad_axioms": [],
         "class": "affirmative",
         "constants": [
+          "ThreeVectorRademacher.hybridV3"
+        ],
+        "name": "ThreeVectorRademacher.Sanity.hybridV3_pos",
+        "statement": "ThreeVectorRademacher.hybridV3 2 0 = -1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
           "ThreeVectorRademacher.IsUnitBall"
         ],
         "name": "ThreeVectorRademacher.Sanity.rademacher_hinge_le_nonvacuous",
         "statement": "∃ (n : ℕ) (v : Fin n → ℝ) (_ : ThreeVectorRademacher.IsUnitBall v), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ThreeVectorRademacher.hybridV3"
+        ],
+        "name": "ThreeVectorRademacher.Sanity.hybridV3_neg",
+        "statement": "ThreeVectorRademacher.hybridV3 2 1 ≠ -1"
       },
       {
         "axioms": [
@@ -821,6 +1080,29 @@
           "Quot.sound"
         ],
         "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ThreeVectorRademacher.hybridV2",
+          "ThreeVectorRademacher.hybridV1"
+        ],
+        "name": "ThreeVectorRademacher.Sanity.hybridV2_neg",
+        "statement": "ThreeVectorRademacher.hybridV2 3 1 ≠ ThreeVectorRademacher.hybridV1 3 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ThreeVectorRademacher.Sanity.rademacher_max_three_sharp_hybrid_nonvacuous",
+        "statement": "∃ (n : ℕ) (_ : 2 ≤ n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
         "class": "affirmative",
         "constants": [
           "ThreeVectorRademacher.IsUnitBall"
@@ -855,6 +1137,20 @@
         ],
         "name": "ThreeVectorRademacher.Sanity.rademacher_max_three_n2_exact_nonvacuous",
         "statement": "∃ (v₁ : Fin 2 → ℝ) (v₂ : Fin 2 → ℝ) (v₃ : Fin 2 → ℝ) (_ : ThreeVectorRademacher.IsUnitBall v₁) (_ : ThreeVectorRademacher.IsUnitBall v₂) (_ : ThreeVectorRademacher.IsUnitBall v₃), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ThreeVectorRademacher.hybridV1"
+        ],
+        "name": "ThreeVectorRademacher.Sanity.hybridV1_neg",
+        "statement": "ThreeVectorRademacher.hybridV1 3 0 ≠ 0"
       },
       {
         "axioms": [
@@ -907,17 +1203,24 @@
     ],
     "definition_tests": {
       "affirmative": [
+        "ThreeVectorRademacher.Sanity.hybridV1_pos",
+        "ThreeVectorRademacher.Sanity.hybridV2_pos",
+        "ThreeVectorRademacher.Sanity.hybridV3_pos",
         "ThreeVectorRademacher.Sanity.isUnitBall_pos",
         "ThreeVectorRademacher.Sanity.radHinge_pos",
         "ThreeVectorRademacher.Sanity.radMaxThree_pos",
         "ThreeVectorRademacher.Sanity.sign_pos"
       ],
       "negative": [
+        "ThreeVectorRademacher.Sanity.hybridV1_neg",
+        "ThreeVectorRademacher.Sanity.hybridV2_neg",
+        "ThreeVectorRademacher.Sanity.hybridV3_neg",
         "ThreeVectorRademacher.Sanity.isUnitBall_neg",
         "ThreeVectorRademacher.Sanity.radHinge_neg",
         "ThreeVectorRademacher.Sanity.radMaxThree_neg",
         "ThreeVectorRademacher.Sanity.sign_neg"
       ]
     }
-  }
+  },
+  "axioms_out": "ThreeVectorRademacher/axioms.out"
 }

@@ -10,9 +10,9 @@ public import ThreeVectorRademacher
 /-!
 # Implementation Axiom Audit for `ThreeVectorRademacher`
 
-Audits all 10 public declarations across `ThreeVectorRademacher.Defs` (4 definitions)
-and `ThreeVectorRademacher.Basic` (6 compared theorems declared in `Challenge.lean`)
-via `#check` and `#print axioms`.
+Audits all 14 public declarations across `ThreeVectorRademacher.Defs` (7 definitions, including
+the 3 named witness definitions) and `ThreeVectorRademacher.Basic` (the 7 compared theorems declared
+in `Challenge.lean`) via `#check` and `#print axioms`.
 Generated and checked by AI systems.
 -/
 
@@ -24,6 +24,12 @@ Generated and checked by AI systems.
 #print axioms ThreeVectorRademacher.radMaxThree
 #check @ThreeVectorRademacher.radHinge
 #print axioms ThreeVectorRademacher.radHinge
+#check @ThreeVectorRademacher.hybridV1
+#print axioms ThreeVectorRademacher.hybridV1
+#check @ThreeVectorRademacher.hybridV2
+#print axioms ThreeVectorRademacher.hybridV2
+#check @ThreeVectorRademacher.hybridV3
+#print axioms ThreeVectorRademacher.hybridV3
 
 #check @ThreeVectorRademacher.rademacher_max_three_le
 #print axioms ThreeVectorRademacher.rademacher_max_three_le
@@ -31,6 +37,8 @@ Generated and checked by AI systems.
 #print axioms ThreeVectorRademacher.rademacher_hinge_le
 #check @ThreeVectorRademacher.rademacher_max_three_sharp_all_n
 #print axioms ThreeVectorRademacher.rademacher_max_three_sharp_all_n
+#check @ThreeVectorRademacher.rademacher_max_three_sharp_hybrid
+#print axioms ThreeVectorRademacher.rademacher_max_three_sharp_hybrid
 #check @ThreeVectorRademacher.rademacher_max_three_n2_exact
 #print axioms ThreeVectorRademacher.rademacher_max_three_n2_exact
 #check @ThreeVectorRademacher.strict_necessity_unit_ball

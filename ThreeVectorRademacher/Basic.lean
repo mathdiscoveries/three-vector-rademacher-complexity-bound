@@ -15,7 +15,7 @@ import Mathlib.Tactic
 /-!
 # Pure-Kernel Proofs for `ThreeVectorRademacher`
 
-Proves all 6 compared theorems declared in `Challenge.lean`:
+Proves all 7 compared theorems declared in `Challenge.lean`:
 1. `rademacher_max_three_le`: sharp `(1 + √2) / 2` bound for three unit-ball vectors (`n ≥ 1`).
 2. `rademacher_hinge_le`: sharp single-vector shifted-hinge bound
    `E_ε[(⟨ε, v⟩ - (2 - √2))₊] ≤ (√2 - 1) / 2` on the unit ball.
@@ -26,6 +26,8 @@ Proves all 6 compared theorems declared in `Challenge.lean`:
 6. `non_rademacher_symmetric_obstruction`: 6-state equiprobable mean-zero unit-variance triple
    achieving expected maximum `√(3 / 2) > (1 + √2) / 2` (joint sign symmetry holds for the
    displayed 6-row proof witness below and is not an explicit conjunct of the compared statement).
+7. `rademacher_max_three_sharp_hybrid`: the named vectors `hybridV1 n`, `hybridV2 n`, `hybridV3 n`
+   lie in the unit ball and attain `(1 + √2) / 2` for every `n ≥ 2`.
 
 Zero `sorry`, zero `native_decide`, standard axioms `{propext, Classical.choice, Quot.sound}` only.
 Generated and checked by AI systems.
@@ -684,15 +686,6 @@ private lemma sum_fin_bool_zero (f : (Fin 0 → Bool) → ℝ) :
   rw [Fintype.sum_unique]
   exact congrArg f (Subsingleton.elim _ _)
 
-private noncomputable def hybridV1 (n : ℕ) : Fin n → ℝ :=
-  fun i => if i.val = 0 then 1 / Real.sqrt 2 else if i.val = 1 then 1 / Real.sqrt 2 else 0
-
-private noncomputable def hybridV2 (n : ℕ) : Fin n → ℝ :=
-  fun i => if i.val = 0 then 1 / Real.sqrt 2 else if i.val = 1 then -(1 / Real.sqrt 2) else 0
-
-private def hybridV3 (n : ℕ) : Fin n → ℝ :=
-  fun i => if i.val = 0 then -1 else 0
-
 private lemma radMaxThree_append_zero {n : ℕ} (v₁ v₂ v₃ : Fin n → ℝ) :
     radMaxThree (Fin.snoc v₁ 0 : Fin (n + 1) → ℝ)
       (Fin.snoc v₂ 0 : Fin (n + 1) → ℝ)
@@ -769,7 +762,11 @@ private lemma isUnitBall_snoc_zero {n : ℕ} {v : Fin n → ℝ} (hv : IsUnitBal
   unfold IsUnitBall at *
   simpa [Fin.sum_univ_castSucc] using hv
 
-private theorem rademacher_max_three_sharp_hybrid (n : ℕ) (hn : 2 ≤ n) :
+/-- Universal exact attainment by the named witness: for all `n ≥ 2` the three vectors
+`hybridV1 n = (1/√2, 1/√2, 0, …)`, `hybridV2 n = (1/√2, -1/√2, 0, …)` and
+`hybridV3 n = (-1, 0, …)` lie in the closed unit ball of `ℝⁿ` and achieve
+`radMaxThree = (1 + √2) / 2`. -/
+theorem rademacher_max_three_sharp_hybrid (n : ℕ) (hn : 2 ≤ n) :
     IsUnitBall (hybridV1 n) ∧ IsUnitBall (hybridV2 n) ∧ IsUnitBall (hybridV3 n) ∧
     radMaxThree (hybridV1 n) (hybridV2 n) (hybridV3 n) = (1 + Real.sqrt 2) / 2 := by
   induction n, hn using Nat.le_induction with

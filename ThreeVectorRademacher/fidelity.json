@@ -2,213 +2,340 @@
   "schema_version": 2,
   "target": "ThreeVectorRademacher",
   "spec_module": "Challenge",
-  "sources_sha256": "510d54d467be1bc604d1dc066cfd24a7ff9a779b0db38c49e18ed1de755dc976",
+  "spec_sha256": "1017d26b75a90841fa406f00ed88cdb5d918c2cefbd02afa381c6cc9c23d25bf",
+  "sources_sha256": "53132180d94350091da002a792a63fd7be3cc0463d6e8ce9940b66cd6ed56f10",
   "verdict": "PASS",
-  "scope": {
-    "claims_total": 6,
-    "claims_exact_in_lean": 6,
-    "claims_external_compute_scale": 0,
-    "audited_public_declarations": "Verify.lean explicitly queries 10 declarations via #check and #print axioms. Defs.lean supplies 4 named public definitions (ThreeVectorRademacher.sign, ThreeVectorRademacher.IsUnitBall, ThreeVectorRademacher.radMaxThree, ThreeVectorRademacher.radHinge). Basic.lean supplies 6 compared theorems (ThreeVectorRademacher.rademacher_max_three_le, ThreeVectorRademacher.rademacher_hinge_le, ThreeVectorRademacher.rademacher_max_three_sharp_all_n, ThreeVectorRademacher.rademacher_max_three_n2_exact, ThreeVectorRademacher.strict_necessity_unit_ball, ThreeVectorRademacher.non_rademacher_symmetric_obstruction). Sanity.lean compiles separately.",
-    "lean_files": 7,
-    "sanity_public_theorems": 13,
-    "summary": "6 of 6 compared claims, 6 of 6 main results and 6 of 6 abstract claims match exactly. No external hypotheses. The 13 separate Sanity theorems comprise 5 premise witnesses and 4 affirmative plus 4 negative definition tests. C06 has zero leading binders."
-  },
+  "blocking_reds": 0,
+  "discipline": "stat-ml",
+  "open_problems": [],
   "external_hypotheses": [],
+  "scope": "Write C = (1 + √2)/2 and H = (√2 − 1)/2. Comparison of C01–C07 and seven definitions for unnormalized finite-class Rademacher averages. All coordinates use independent fair signs shared across vectors. C04 gives only an upper bound. C05 requires R > (1 + √2)/2. C06 asks for moments, expected maximum and a strict gap, without an explicit symmetry clause. Proof bodies, implementation axioms and publication claims are outside this audit.",
   "claims": [
     {
       "claim_id": "C01",
-      "informal_statement": "For every natural number $n \\ge 1$ and every three vectors `v₁, v₂, v₃ : Fin n → ℝ` satisfying `IsUnitBall v₁`, `IsUnitBall v₂`, and `IsUnitBall v₃`, we have `radMaxThree v₁ v₂ v₃ ≤ (1 + Real.sqrt 2) / 2`.",
+      "id": "C01",
       "lean_theorem": "ThreeVectorRademacher.rademacher_max_three_le",
       "lean_statement_sha256": "3fc3816d40e7cefcc8ddbfc86914b1b92206c4a9e1f5ab39acb67955e7489221",
-      "nonvacuous_witness": "ThreeVectorRademacher.Sanity.rademacher_max_three_le_nonvacuous",
+      "informal_statement": "For every natural number $n \\ge 1$ and every three vectors `v₁, v₂, v₃ : Fin n → ℝ` satisfying `IsUnitBall v₁`, `IsUnitBall v₂`, and `IsUnitBall v₃`, we have `radMaxThree v₁ v₂ v₃ ≤ (1 + Real.sqrt 2) / 2`.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
-      "role": "main"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ThreeVectorRademacher.Sanity.rademacher_max_three_le_nonvacuous",
+      "outside_lean_barrier": null
     },
     {
       "claim_id": "C02",
-      "informal_statement": "For every natural number $n \\in \\mathbb{N}$ and every vector `v : Fin n → ℝ` satisfying `IsUnitBall v`, we have `radHinge v ≤ (Real.sqrt 2 - 1) / 2`.",
+      "id": "C02",
       "lean_theorem": "ThreeVectorRademacher.rademacher_hinge_le",
       "lean_statement_sha256": "c8d6752be7ccfe83cb9f5099961ee1014f1aecfe951a8c0764d601d03709ae0c",
-      "nonvacuous_witness": "ThreeVectorRademacher.Sanity.rademacher_hinge_le_nonvacuous",
+      "informal_statement": "For every natural number $n \\in \\mathbb{N}$ and every vector `v : Fin n → ℝ` satisfying `IsUnitBall v`, we have `radHinge v ≤ (Real.sqrt 2 - 1) / 2`.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
-      "role": "main"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ThreeVectorRademacher.Sanity.rademacher_hinge_le_nonvacuous",
+      "outside_lean_barrier": null
     },
     {
       "claim_id": "C03",
-      "informal_statement": "For every natural number $n \\ge 2$, there exist three vectors `v₁, v₂, v₃ : Fin n → ℝ` satisfying `IsUnitBall v₁`, `IsUnitBall v₂`, `IsUnitBall v₃`, and `radMaxThree v₁ v₂ v₃ = (1 + Real.sqrt 2) / 2`.",
+      "id": "C03",
       "lean_theorem": "ThreeVectorRademacher.rademacher_max_three_sharp_all_n",
       "lean_statement_sha256": "540122e1b8cbe58594b0c63dbc3bb312a8e32a2c7178c34ab37a674d24ed604b",
-      "nonvacuous_witness": "ThreeVectorRademacher.Sanity.rademacher_max_three_sharp_all_n_nonvacuous",
+      "informal_statement": "For every natural number $n \\ge 2$, there exist three vectors `v₁, v₂, v₃ : Fin n → ℝ` satisfying `IsUnitBall v₁`, `IsUnitBall v₂`, `IsUnitBall v₃`, and `radMaxThree v₁ v₂ v₃ = (1 + Real.sqrt 2) / 2`.",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
-      "role": "main"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ThreeVectorRademacher.Sanity.rademacher_max_three_sharp_all_n_nonvacuous",
+      "outside_lean_barrier": null
     },
     {
       "claim_id": "C04",
-      "informal_statement": "For every three vectors `v₁, v₂, v₃ : Fin 2 → ℝ` satisfying `IsUnitBall v₁`, `IsUnitBall v₂`, and `IsUnitBall v₃`, we have `radMaxThree v₁ v₂ v₃ ≤ (1 + Real.sqrt 2) / 2`.",
+      "id": "C04",
       "lean_theorem": "ThreeVectorRademacher.rademacher_max_three_n2_exact",
       "lean_statement_sha256": "19e8e2bc13e3eb446b7a7c6ee333fa45392dc749477ba1eacf5036406d6e5ecd",
-      "nonvacuous_witness": "ThreeVectorRademacher.Sanity.rademacher_max_three_n2_exact_nonvacuous",
+      "informal_statement": "For every three vectors `v₁, v₂, v₃ : Fin 2 → ℝ` satisfying `IsUnitBall v₁`, `IsUnitBall v₂`, and `IsUnitBall v₃`, we have `radMaxThree v₁ v₂ v₃ ≤ (1 + Real.sqrt 2) / 2`.",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
-      "role": "main"
+      "is_main": false,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ThreeVectorRademacher.Sanity.rademacher_max_three_n2_exact_nonvacuous",
+      "outside_lean_barrier": null
     },
     {
       "claim_id": "C05",
-      "informal_statement": "For every natural number $n \\ge 1$ and every real number $R > (1 + \\sqrt{2}) / 2$, there exist three vectors `v₁, v₂, v₃ : Fin n → ℝ` with squared Euclidean norms `∑ i, (v₁ i) ^ 2 = R ^ 2`, `∑ i, (v₂ i) ^ 2 = R ^ 2`, and `∑ i, (v₃ i) ^ 2 = 0` such that `(1 + Real.sqrt 2) / 2 < radMaxThree v₁ v₂ v₃` (sufficient radius threshold for failure in every dimension $n \\ge 1$; the interval $1 < R \\le (1 + \\sqrt{2}) / 2$ is outside the premise).",
+      "id": "C05",
       "lean_theorem": "ThreeVectorRademacher.strict_necessity_unit_ball",
       "lean_statement_sha256": "e0f5b5abc2bcb007d68691fff6f46b83a94a186e5ca8cbacc94ec66e62638388",
-      "nonvacuous_witness": "ThreeVectorRademacher.Sanity.strict_necessity_unit_ball_nonvacuous",
+      "informal_statement": "For every natural number $n \\ge 1$ and every real number $R > (1 + \\sqrt{2}) / 2$, there exist three vectors `v₁, v₂, v₃ : Fin n → ℝ` with squared Euclidean norms `∑ i, (v₁ i) ^ 2 = R ^ 2`, `∑ i, (v₂ i) ^ 2 = R ^ 2`, and `∑ i, (v₃ i) ^ 2 = 0` such that `(1 + Real.sqrt 2) / 2 < radMaxThree v₁ v₂ v₃` (sufficient radius threshold for failure in every dimension $n \\ge 1$; the interval $1 < R \\le (1 + \\sqrt{2}) / 2$ is outside the premise).",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
-      "role": "main"
+      "is_main": false,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ThreeVectorRademacher.Sanity.strict_necessity_unit_ball_nonvacuous",
+      "outside_lean_barrier": null
     },
     {
       "claim_id": "C06",
-      "informal_statement": "Closed (zero-binder) proposition: there exists a 6-state matrix `Z : Fin 6 → Fin 3 → ℝ` such that every coordinate `j : Fin 3` has equiprobable mean `((1 : ℝ) / 6) * ∑ ω, Z ω j = 0` and variance `((1 : ℝ) / 6) * ∑ ω, (Z ω j) ^ 2 = 1`, the expected maximum satisfies `((1 : ℝ) / 6) * ∑ ω, max (max (Z ω 0) (Z ω 1)) (Z ω 2) = Real.sqrt (3 / 2)`, and `(1 + Real.sqrt 2) / 2 < Real.sqrt (3 / 2)`. (Joint sign symmetry under coordinatewise negation is a property of the explicit 6-row proof witness in `Basic.lean`, not an explicit conjunct of this compared existential proposition.)",
+      "id": "C06",
       "lean_theorem": "ThreeVectorRademacher.non_rademacher_symmetric_obstruction",
       "lean_statement_sha256": "fdae5b77f2b5758a5e38be1a5e02091e61dd290e569623cb7f0284a9858440ed",
-      "nonvacuous_witness": "",
+      "informal_statement": "Closed (zero-binder) proposition: there exists a 6-state matrix `Z : Fin 6 → Fin 3 → ℝ` such that every coordinate `j : Fin 3` has equiprobable mean `((1 : ℝ) / 6) * ∑ ω, Z ω j = 0` and variance `((1 : ℝ) / 6) * ∑ ω, (Z ω j) ^ 2 = 1`, the expected maximum satisfies `((1 : ℝ) / 6) * ∑ ω, max (max (Z ω 0) (Z ω 1)) (Z ω 2) = Real.sqrt (3 / 2)`, and `(1 + Real.sqrt 2) / 2 < Real.sqrt (3 / 2)`. (Joint sign symmetry under coordinatewise negation is a property of the explicit 6-row proof witness in `Basic.lean`, not an explicit conjunct of this compared existential proposition.)",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
-      "role": "main"
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null,
+      "outside_lean_barrier": null
+    },
+    {
+      "claim_id": "C07",
+      "id": "C07",
+      "lean_theorem": "ThreeVectorRademacher.rademacher_max_three_sharp_hybrid",
+      "lean_statement_sha256": "becdce281bf7e64b5c10308aa5fd32948c060d76d45dd93048c13819300b04af",
+      "informal_statement": "For every natural number $n \\ge 2$, the three named vectors `hybridV1 n = (1/√2, 1/√2, 0, …, 0)`, `hybridV2 n = (1/√2, -1/√2, 0, …, 0)` and `hybridV3 n = (-1, 0, …, 0)` in `Fin n → ℝ` satisfy `IsUnitBall (hybridV1 n)`, `IsUnitBall (hybridV2 n)`, `IsUnitBall (hybridV3 n)`, and `radMaxThree (hybridV1 n) (hybridV2 n) (hybridV3 n) = (1 + Real.sqrt 2) / 2` (the explicit extremal triple behind C03).",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ThreeVectorRademacher.Sanity.rademacher_max_three_sharp_hybrid_nonvacuous",
+      "outside_lean_barrier": null
     }
   ],
   "footgun_signoffs": [
     {
-      "kind": "division_operator",
-      "declaration": "ThreeVectorRademacher.non_rademacher_symmetric_obstruction",
-      "justification": "Challenge.lean:111. Lines 111–114 use real weights 1/6 for six states and divide by 2 in both 3/2 and the comparison constant. Both denominators are positive."
-    },
-    {
-      "kind": "junk_value_api",
-      "declaration": "ThreeVectorRademacher.non_rademacher_symmetric_obstruction",
-      "justification": "Challenge.lean:113. Lines 113–114 take real roots of 3/2 twice and of 2 once. Both radicands are strictly positive."
-    },
-    {
-      "kind": "division_operator",
-      "declaration": "ThreeVectorRademacher.radHinge",
-      "justification": "Challenge.lean:53. The real denominator 2^n counts all Boolean functions on Fin n. It is positive for every natural n and equals 1 at n = 0."
-    },
-    {
-      "kind": "junk_value_api",
-      "declaration": "ThreeVectorRademacher.radHinge",
-      "justification": "Challenge.lean:54. Real.sqrt takes the positive input 2. Since 1 < √2 < 2, the threshold 2 − √2 is positive."
-    },
-    {
-      "kind": "nat_truncating_sub",
-      "declaration": "ThreeVectorRademacher.radHinge",
-      "justification": "Challenge.lean:54. The signed sum and Real.sqrt 2 are real. Both subtractions are in ℝ. Only the outer max with 0 clips the result."
-    },
-    {
-      "kind": "division_operator",
       "declaration": "ThreeVectorRademacher.radMaxThree",
-      "justification": "Challenge.lean:45. The normalization divides by the real power 2^n > 0. At n = 0 it assigns weight 1 to the unique empty sign pattern."
-    },
-    {
       "kind": "division_operator",
-      "declaration": "ThreeVectorRademacher.rademacher_hinge_le",
-      "justification": "Challenge.lean:69. The real hinge bound divides the entire numerator √2 − 1 by the positive real 2."
+      "justification": "The average uses real 1/2ⁿ with 2ⁿ strictly positive for every natural n, including 2⁰ = 1.",
+      "file": "Challenge.lean",
+      "line": 47
     },
     {
+      "declaration": "ThreeVectorRademacher.radHinge",
+      "kind": "division_operator",
+      "justification": "The average uses real 1/2ⁿ with 2ⁿ strictly positive for every natural n, including 2⁰ = 1.",
+      "file": "Challenge.lean",
+      "line": 55
+    },
+    {
+      "declaration": "ThreeVectorRademacher.radHinge",
       "kind": "junk_value_api",
-      "declaration": "ThreeVectorRademacher.rademacher_hinge_le",
-      "justification": "Challenge.lean:69. The root in the hinge bound has argument 2 > 0."
+      "justification": "The only radicand here is the positive real 2. Real.sqrt gives its principal positive root.",
+      "file": "Challenge.lean",
+      "line": 56
     },
     {
+      "declaration": "ThreeVectorRademacher.radHinge",
       "kind": "nat_truncating_sub",
+      "justification": "Both the signed sum and 2 − √2 are real. Subtraction allows negative excess, then max with 0 clips it explicitly.",
+      "file": "Challenge.lean",
+      "line": 56
+    },
+    {
+      "declaration": "ThreeVectorRademacher.hybridV1",
+      "kind": "division_operator",
+      "justification": "Both reciprocal coefficients divide real 1 by √2 > 0. The sign of a coefficient does not affect the denominator.",
+      "file": "Challenge.lean",
+      "line": 60
+    },
+    {
+      "declaration": "ThreeVectorRademacher.hybridV1",
+      "kind": "junk_value_api",
+      "justification": "Both branches use the positive real root of 2, so its reciprocal is well defined.",
+      "file": "Challenge.lean",
+      "line": 60
+    },
+    {
+      "declaration": "ThreeVectorRademacher.hybridV2",
+      "kind": "division_operator",
+      "justification": "Both reciprocal coefficients divide real 1 by √2 > 0. The sign of a coefficient does not affect the denominator.",
+      "file": "Challenge.lean",
+      "line": 64
+    },
+    {
+      "declaration": "ThreeVectorRademacher.hybridV2",
+      "kind": "junk_value_api",
+      "justification": "Both branches use the positive real root of 2, so its reciprocal is well defined.",
+      "file": "Challenge.lean",
+      "line": 64
+    },
+    {
+      "declaration": "ThreeVectorRademacher.rademacher_max_three_le",
+      "kind": "division_operator",
+      "justification": "The full real numerator 1 + √2 is divided by positive 2.",
+      "file": "Challenge.lean",
+      "line": 76
+    },
+    {
+      "declaration": "ThreeVectorRademacher.rademacher_max_three_le",
+      "kind": "junk_value_api",
+      "justification": "The only radicand here is the positive real 2. Real.sqrt gives its principal positive root.",
+      "file": "Challenge.lean",
+      "line": 76
+    },
+    {
       "declaration": "ThreeVectorRademacher.rademacher_hinge_le",
-      "justification": "Challenge.lean:69. Real.sqrt 2 fixes √2 − 1 in ℝ, so the numeral 1 is real and natural subtraction cannot truncate the difference."
-    },
-    {
       "kind": "division_operator",
-      "declaration": "ThreeVectorRademacher.rademacher_max_three_le",
-      "justification": "Challenge.lean:62. The upper bound divides the real numerator 1 + √2 by the positive real 2 independently of n."
+      "justification": "The full real numerator √2 − 1 is divided by positive 2.",
+      "file": "Challenge.lean",
+      "line": 83
     },
     {
+      "declaration": "ThreeVectorRademacher.rademacher_hinge_le",
       "kind": "junk_value_api",
-      "declaration": "ThreeVectorRademacher.rademacher_max_three_le",
-      "justification": "Challenge.lean:62. The upper bound uses the principal real root at 2 > 0."
+      "justification": "The only radicand here is the positive real 2. Real.sqrt gives its principal positive root.",
+      "file": "Challenge.lean",
+      "line": 83
     },
     {
-      "kind": "division_operator",
-      "declaration": "ThreeVectorRademacher.rademacher_max_three_n2_exact",
-      "justification": "Challenge.lean:84. The dimension-two bound has fixed positive denominator 2 in ℝ."
+      "declaration": "ThreeVectorRademacher.rademacher_hinge_le",
+      "kind": "nat_truncating_sub",
+      "justification": "Real.sqrt 2 forces real subtraction of 1. There is no natural-number truncation.",
+      "file": "Challenge.lean",
+      "line": 83
     },
     {
-      "kind": "junk_value_api",
-      "declaration": "ThreeVectorRademacher.rademacher_max_three_n2_exact",
-      "justification": "Challenge.lean:84. The dimension-two bound takes the root of 2 > 0."
-    },
-    {
-      "kind": "division_operator",
       "declaration": "ThreeVectorRademacher.rademacher_max_three_sharp_all_n",
-      "justification": "Challenge.lean:77. The equality target has fixed positive real denominator 2 for every admissible dimension."
-    },
-    {
-      "kind": "junk_value_api",
-      "declaration": "ThreeVectorRademacher.rademacher_max_three_sharp_all_n",
-      "justification": "Challenge.lean:77. The attained value uses the real root at 2 > 0."
-    },
-    {
       "kind": "division_operator",
-      "declaration": "ThreeVectorRademacher.strict_necessity_unit_ball",
-      "justification": "Challenge.lean:93. Both the premise on line 93 and strict comparison on line 98 divide by the positive real 2. Neither divides by R."
+      "justification": "The full real numerator 1 + √2 is divided by positive 2.",
+      "file": "Challenge.lean",
+      "line": 91
     },
     {
+      "declaration": "ThreeVectorRademacher.rademacher_max_three_sharp_all_n",
       "kind": "junk_value_api",
+      "justification": "The only radicand here is the positive real 2. Real.sqrt gives its principal positive root.",
+      "file": "Challenge.lean",
+      "line": 91
+    },
+    {
+      "declaration": "ThreeVectorRademacher.rademacher_max_three_sharp_hybrid",
+      "kind": "division_operator",
+      "justification": "The full real numerator 1 + √2 is divided by positive 2.",
+      "file": "Challenge.lean",
+      "line": 100
+    },
+    {
+      "declaration": "ThreeVectorRademacher.rademacher_max_three_sharp_hybrid",
+      "kind": "junk_value_api",
+      "justification": "The only radicand here is the positive real 2. Real.sqrt gives its principal positive root.",
+      "file": "Challenge.lean",
+      "line": 100
+    },
+    {
+      "declaration": "ThreeVectorRademacher.rademacher_max_three_n2_exact",
+      "kind": "division_operator",
+      "justification": "The full real numerator 1 + √2 is divided by positive 2.",
+      "file": "Challenge.lean",
+      "line": 107
+    },
+    {
+      "declaration": "ThreeVectorRademacher.rademacher_max_three_n2_exact",
+      "kind": "junk_value_api",
+      "justification": "The only radicand here is the positive real 2. Real.sqrt gives its principal positive root.",
+      "file": "Challenge.lean",
+      "line": 107
+    },
+    {
       "declaration": "ThreeVectorRademacher.strict_necessity_unit_ball",
-      "justification": "Challenge.lean:93. Both occurrences on lines 93 and 98 take the root of 2 > 0 independently of R."
+      "kind": "division_operator",
+      "justification": "Lines 116 and 121 divide the full real numerator 1 + √2 by positive 2, independently of R.",
+      "file": "Challenge.lean",
+      "line": 116
+    },
+    {
+      "declaration": "ThreeVectorRademacher.strict_necessity_unit_ball",
+      "kind": "junk_value_api",
+      "justification": "Both comparisons at lines 116 and 121 take the real root of positive 2.",
+      "file": "Challenge.lean",
+      "line": 116
+    },
+    {
+      "declaration": "ThreeVectorRademacher.non_rademacher_symmetric_obstruction",
+      "kind": "division_operator",
+      "justification": "Lines 134–137 use real division by 6 for all three averages and by 2 for both radicands 3/2 and the bound. Both divisors are positive.",
+      "file": "Challenge.lean",
+      "line": 134
+    },
+    {
+      "declaration": "ThreeVectorRademacher.non_rademacher_symmetric_obstruction",
+      "kind": "junk_value_api",
+      "justification": "Both roots of 3/2 at lines 136–137 and the root of 2 at line 137 have strictly positive real arguments.",
+      "file": "Challenge.lean",
+      "line": 136
     }
   ],
   "domain_model_checks": [
     {
       "decl": "ThreeVectorRademacher.sign",
-      "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger §1 (sign)",
+      "discipline": "stat-ml",
+      "canonical_reference": "A fair Boolean encodes a Rademacher sign, true gives real +1 and false gives −1.",
+      "fidelity": "exact",
       "restrictions": [],
       "stated_in": [],
       "restriction_excerpts": [],
-      "fidelity": "exact",
-      "notes": "Bool has precisely two values. The true case returns real 1 and the false case returns real −1. Sanity checks sign true = 1 and sign false ≠ 1."
+      "notes": "Both branches agree. Uniformity comes from the outer sum."
     },
     {
       "decl": "ThreeVectorRademacher.IsUnitBall",
-      "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger §1 (IsUnitBall)",
+      "discipline": "stat-ml",
+      "canonical_reference": "The closed Euclidean unit ball consists of real vectors with sum of squared coordinates at most one.",
+      "fidelity": "exact",
       "restrictions": [],
       "stated_in": [],
       "restriction_excerpts": [],
-      "fidelity": "exact",
-      "notes": "Every v : Fin n → ℝ is tested by ∑ᵢ v(i)² ≤ 1. The origin and boundary belong. The empty sum is zero. The one-dimensional tests accept (1) and reject (2)."
+      "notes": "The finite sum includes all coordinates. Boundary points and the empty vector qualify."
     },
     {
       "decl": "ThreeVectorRademacher.radMaxThree",
-      "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger §1 (radMaxThree)",
+      "discipline": "stat-ml",
+      "canonical_reference": "The unnormalized Rademacher average of a three-element list is the expectation of the largest of the three inner products with one common random sign vector.",
+      "fidelity": "exact",
       "restrictions": [],
       "stated_in": [],
       "restriction_excerpts": [],
-      "fidelity": "exact",
-      "notes": "All three real vectors use the same ε : Fin n → Bool. Average the pointwise maximum of three signed sums over all 2ⁿ patterns, without absolute values, clipping, norm premises or a factor 1/n. The sole empty pattern gives zero. Sanity checks 1 and excludes 0 for (1, −1, 0) in dimension one."
+      "notes": "All 2ⁿ assignments have weight 2⁻ⁿ. The maximum precedes averaging, with no absolute value, clipping, distinctness condition or extra 1/n. The packet equation agrees."
     },
     {
       "decl": "ThreeVectorRademacher.radHinge",
-      "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger §1 (radHinge)",
+      "discipline": "stat-ml",
+      "canonical_reference": "The shifted hinge is the expected positive part of a signed sum minus the fixed threshold 2 − √2.",
+      "fidelity": "exact",
       "restrictions": [],
       "stated_in": [],
       "restriction_excerpts": [],
+      "notes": "The threshold is subtracted once after summing. Each of the 2ⁿ sign patterns contributes its own positive part with weight 2⁻ⁿ."
+    },
+    {
+      "decl": "ThreeVectorRademacher.hybridV1",
+      "discipline": "stat-ml",
+      "canonical_reference": "The first extremal direction has coordinates (1/√2, 1/√2, 0, …) restricted to the available indices.",
       "fidelity": "exact",
-      "notes": "For each ε subtract 2 − √2 once from the full signed sum in ℝ, take its maximum with 0 and average with weight 1/2ⁿ. Equality at the threshold contributes zero. At n = 0 the unique term is zero. Sanity checks zero at (0) and a nonzero value at (1)."
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "notes": "Natural index tests select two positive entries when n ≥ 2, with zero tail."
+    },
+    {
+      "decl": "ThreeVectorRademacher.hybridV2",
+      "discipline": "stat-ml",
+      "canonical_reference": "The second extremal direction has coordinates (1/√2, −1/√2, 0, …) restricted to the available indices.",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "notes": "Only the second entry changes sign. At n = 1 this agrees with the first direction."
+    },
+    {
+      "decl": "ThreeVectorRademacher.hybridV3",
+      "discipline": "stat-ml",
+      "canonical_reference": "The third extremal direction is the negative first coordinate vector when that coordinate exists, with zero tail.",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "notes": "The natural index test gives −1 precisely at 0. The vector is empty at n = 0."
     }
   ]
 }

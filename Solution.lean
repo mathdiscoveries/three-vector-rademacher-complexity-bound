@@ -11,7 +11,7 @@ public import ThreeVectorRademacher
 # Palomar Solution: Sharp `(1 + √2) / 2` Three-Vector Finite-Class Rademacher Complexity Bound
 
 Re-exports the complete pure-kernel proofs of `ThreeVectorRademacher` matching
-all 6 compared theorems declared in `Challenge.lean` (`comparator.json`).
+all 7 compared theorems declared in `Challenge.lean` (`comparator.json`).
 Zero `sorry`, zero `native_decide`, standard axioms
 `{propext, Classical.choice, Quot.sound}` only.
 Generated and checked by AI systems.

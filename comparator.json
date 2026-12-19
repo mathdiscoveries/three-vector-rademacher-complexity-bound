@@ -5,6 +5,7 @@
     "ThreeVectorRademacher.rademacher_max_three_le",
     "ThreeVectorRademacher.rademacher_hinge_le",
     "ThreeVectorRademacher.rademacher_max_three_sharp_all_n",
+    "ThreeVectorRademacher.rademacher_max_three_sharp_hybrid",
     "ThreeVectorRademacher.rademacher_max_three_n2_exact",
     "ThreeVectorRademacher.strict_necessity_unit_ball",
     "ThreeVectorRademacher.non_rademacher_symmetric_obstruction"
