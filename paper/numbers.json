@@ -1,0 +1,376 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "sqrt2_brackets_valid",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "threshold_identity",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "hybrid_n2_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "hybrid_n4_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "hinge_tight_e1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "hinge_tight_diag",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "spread_bound_strictly_below_c_star",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "obstruction_exceeds_main",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "asym_three_state_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "triangle_exceeds_obstruction",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_-20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_-19",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_-18",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_-17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_-16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_-15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_-14",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_-13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_-12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_-11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_-10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_-9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_-8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_-7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_-6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_-5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_-3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_-1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_14",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_18",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_19",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sos_id_20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "psi_affine_max_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "low_band_quadratic_identities",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "low_band_endpoint_bounds",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "low_band_interval_cover",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "mid_band_interval_cover",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "mid_band_tight_at_inv_sqrt2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "high_band_factorization_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "high_band_interval_cover",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "asym_obs_6dp": {
+      "auxiliary": false,
+      "key": "asym_obs_6dp",
+      "note": "3-state asymmetric mean-zero unit-variance maximum sqrt(2)",
+      "ratio": null,
+      "raw": "1.414214",
+      "tex": "1.414214",
+      "word": null
+    },
+    "hinge_const_6dp": {
+      "auxiliary": false,
+      "key": "hinge_const_6dp",
+      "note": "Sharp single-vector shifted-hinge bound (sqrt(2) - 1)/2",
+      "ratio": null,
+      "raw": "0.207107",
+      "tex": "0.207107",
+      "word": null
+    },
+    "main_const_6dp": {
+      "auxiliary": false,
+      "key": "main_const_6dp",
+      "note": "Sharp three-vector Rademacher bound (1 + sqrt(2))/2",
+      "ratio": null,
+      "raw": "1.207107",
+      "tex": "1.207107",
+      "word": null
+    },
+    "massart_const_4dp": {
+      "auxiliary": false,
+      "key": "massart_const_4dp",
+      "note": "Classical Massart finite-class constant sqrt(2 ln 3)",
+      "ratio": null,
+      "raw": "1.4823",
+      "tex": "1.4823",
+      "word": null
+    },
+    "obstruction_6dp": {
+      "auxiliary": false,
+      "key": "obstruction_6dp",
+      "note": "6-state symmetric non-Rademacher unit-variance maximum sqrt(3/2)",
+      "ratio": null,
+      "raw": "1.224745",
+      "tex": "1.224745",
+      "word": null
+    },
+    "spread_bound_6dp": {
+      "auxiliary": false,
+      "key": "spread_bound_6dp",
+      "note": "Relaxed spread cubic upper bound at u=1, q=9/100",
+      "ratio": null,
+      "raw": "0.199864",
+      "tex": "0.199864",
+      "word": null
+    },
+    "t_star_6dp": {
+      "auxiliary": false,
+      "key": "t_star_6dp",
+      "note": "Optimal decoupling threshold t* = 2 - sqrt(2)",
+      "ratio": null,
+      "raw": "0.585786",
+      "tex": "0.585786",
+      "word": null
+    },
+    "triangle_const_4dp": {
+      "auxiliary": false,
+      "key": "triangle_const_4dp",
+      "note": "Pairwise L2 triangle-perimeter bound 3*sqrt(3)/4",
+      "ratio": null,
+      "raw": "1.2990",
+      "tex": "1.2990",
+      "word": null
+    }
+  }
+}
