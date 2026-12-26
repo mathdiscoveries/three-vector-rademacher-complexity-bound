@@ -299,15 +299,16 @@ def check_mid_band() -> tuple[bool, bool]:
         _, r_hi = sqrt_rat_bracket(Fraction(1) - lo * lo)
         r_iv = Interval(r_lo, r_hi)
         a_iv = Interval(lo, hi)
-        # Verify the three strictly positive reduced forms from Basic.lean:349-352
-        # (the fourth, sqrt(2) - a - r >= 0, is proved algebraically by (a+r)^2 <= 2)
+        # Verify the three strictly positive reduced forms, q0, q1 and q3 in the
+        # theorem branchOK_mid of Basic.lean (the fourth, q2: sqrt(2) - a - r >= 0,
+        # is proved algebraically by (a+r)^2 <= 2)
         f0 = Interval(Fraction(4)) * s_iv - Interval(Fraction(4)) - r_iv
         f1 = Interval(Fraction(4)) - r_iv - Interval(Fraction(4)) * a_iv
         f3 = Interval(Fraction(4)) - Interval(Fraction(5)) * r_iv
         if min(f0.lo, f1.lo, f3.lo) <= 0:
             interval_ok = False
             break
-    # Exact tightness at a = 1/sqrt(2), r = 1/sqrt(2), B = sqrt(2)/8, A = (3*sqrt(2) - 4)/8:
+    # Exact tightness at a = 1/sqrt(2), r = 1/sqrt(2), B = sqrt(2)/8, A = (7*sqrt(2) - 8)/16:
     a_t = 1.0 / math.sqrt(2.0)
     r_t = math.sqrt(1.0 - a_t * a_t)
     t_f = 2.0 - math.sqrt(2.0)
@@ -428,11 +429,14 @@ def main() -> None:
     )
     asym_means = [sum(row[j] for row in asym_rows) / 3 for j in range(3)]
     asym_vars = [sum(row[j] ** 2 for row in asym_rows) / 6 for j in range(3)]
+    # the three rows of maximum 2, divided by sqrt(2), give the mean 2/sqrt(2)
+    asym_max = Fraction(sum(max(row) for row in asym_rows), 3)
     asym_obs = math.sqrt(2.0)
     e.check(
         "asym_three_state_exact",
         all(m == 0 for m in asym_means)
         and all(v == 1 for v in asym_vars)
+        and asym_max == 2
         and asym_obs > s_obs,
     )
 
