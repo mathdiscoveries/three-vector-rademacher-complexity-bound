@@ -143,6 +143,91 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "arXiv:2610.07526 (2026). Contextual background (abstract checked, full text unread)."
+  - title: "On the Bennett-Hoeffding inequality"
+    authors:
+      - "Iosif Pinelis"
+    id: "arXiv:0902.4058"
+    type: paper
+    location: "https://arxiv.org/abs/0902.4058"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Optimum bounds for the distributions of martingales in Banach spaces"
+    authors:
+      - "Iosif Pinelis"
+    id: "arXiv:1208.2200"
+    type: paper
+    location: "https://arxiv.org/abs/1208.2200"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "A tight Gaussian bound for weighted sums of Rademacher random variables"
+    authors:
+      - "Vidmantas Kastytis Bentkus"
+      - "Dainius Dzindzalieta"
+    id: "doi:10.3150/14-BEJ603"
+    type: paper
+    location: "https://doi.org/10.3150/14-BEJ603"
+    relationship: background
+    author_endorsement: n/a
+    note: "Bernoulli 21 (2015), no. 2, 1231-1237, Zbl 1332.60064. Contextual background (metadata checked, full text unread). Published/alternate record: arXiv:1307.3451."
+  - title: "Maximizing the expected range from dependent observations under mean-variance information"
+    authors:
+      - "Nickos Papadatos"
+    id: "doi:10.1080/02331888.2015.1074234"
+    type: paper
+    location: "https://doi.org/10.1080/02331888.2015.1074234"
+    relationship: adapts
+    author_endorsement: not-contacted
+    note: "Statistics 50 (2016), no. 3, 596-629 (arXiv:1405.6884). Example 3.1 characterizes the extremal vectors of the expected range, for equal means and equal variances, by derangement matrices; the average of the two 3-cycle derangements is the six-state triple of non_rademacher_symmetric_obstruction. The Lean proof checks that triple directly; the characterization is not formalized (read in full, arXiv version 2)."
+  - title: "Localization of VC classes: beyond local Rademacher complexities"
+    authors:
+      - "Nikita Zhivotovskiy"
+      - "Steve Hanneke"
+    id: "doi:10.1016/j.tcs.2017.12.029"
+    type: paper
+    location: "https://doi.org/10.1016/j.tcs.2017.12.029"
+    relationship: background
+    author_endorsement: n/a
+    note: "Theoretical Computer Science (2018), Zbl 1398.68471 (the 2016 conference version is Zbl 1398.68472). Contextual background (metadata checked, full text unread). Published/alternate record: arXiv:1606.00922."
+  - title: "A Two-regime Khintchine Inequality and an Improved Bound on the Degree-1 Fourier Weight for Linear Threshold Functions"
+    authors:
+      - "Xuan Fang"
+      - "Tianyu Wang"
+    id: "arXiv:2608.27908"
+    type: paper
+    location: "https://arxiv.org/abs/2608.27908"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Average pairwise Hamming distance of a subset in a hypercube"
+    authors:
+      - "Yijia Fang"
+      - "Hao Huang"
+    id: "arXiv:2610.40486"
+    type: paper
+    location: "https://arxiv.org/abs/2610.40486"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Distribution-free bounds on the mean of the maximum of a dependent sample"
+    authors:
+      - "Barry C. Arnold"
+    id: "doi:10.1137/0138014"
+    type: paper
+    location: "https://doi.org/10.1137/0138014"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "SIAM J. Appl. Math. 38 (1980), no. 1, 163-167. Sharp bounds sqrt(n - 1) and, for symmetric variables, sqrt(n/2) on the mean maximum of n >= 2 identically distributed variables with mean 0 and variance 1. Background, not formalized in Lean (abstract read in the Crossref record, full text unread)."
+  - title: "A Note on Symmetric Bernoulli Random Variables"
+    authors:
+      - "Morris L. Eaton"
+    id: "doi:10.1214/aoms/1177696897"
+    type: paper
+    location: "https://doi.org/10.1214/aoms/1177696897"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
 
 related_formalizations: []
 
