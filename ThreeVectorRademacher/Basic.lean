@@ -6,11 +6,21 @@ Authors: Tyler B. Hughes
 module
 
 public import ThreeVectorRademacher.Defs
+public import Mathlib.Algebra.BigOperators.Field
+public import Mathlib.Algebra.BigOperators.Fin
 public import Mathlib.Analysis.Real.Sqrt
 public import Mathlib.Data.Fintype.BigOperators
 public import Mathlib.Data.Fintype.Pi
-
-import Mathlib.Tactic
+public import Mathlib.Tactic.Ext
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.Push
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.Set
+public import Mathlib.Tactic.SplitIfs
 
 /-!
 # Pure-Kernel Proofs for `ThreeVectorRademacher`

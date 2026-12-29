@@ -6,8 +6,9 @@ Authors: Tyler B. Hughes
 module
 
 public import ThreeVectorRademacher
-
-import Mathlib.Tactic
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Ring
 
 /-!
 # Kernel-Checked Hypothesis-Satisfiability Witnesses and Definition Tests (`ThreeVectorRademacher.Sanity`)

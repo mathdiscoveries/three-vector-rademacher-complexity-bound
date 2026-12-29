@@ -1,12 +1,13 @@
 {
   "status": "PASS",
   "verify_file": "ThreeVectorRademacher/Verify.lean",
-  "print_axioms_statements": 14,
+  "declarations_verified": 14,
+  "axioms_stdout_sha256": "758f24f3f915f0cd67f6992e6c7c0006fdd4c5dd3adccb063ddebe0770c6fd15",
   "kernel_bound": true,
   "spec_footguns": [
     {
       "file": "Challenge.lean",
-      "line": 60,
+      "line": 62,
       "kind": "division_operator",
       "declaration": "ThreeVectorRademacher.hybridV1",
       "snippet": "fun i => if i.val = 0 then 1 / Real.sqrt 2 else if i.val = 1 then 1 / Real.sqrt 2 else 0",
@@ -21,7 +22,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 60,
+      "line": 62,
       "kind": "junk_value_api",
       "declaration": "ThreeVectorRademacher.hybridV1",
       "api": "Real.sqrt",
@@ -36,7 +37,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 64,
+      "line": 66,
       "kind": "division_operator",
       "declaration": "ThreeVectorRademacher.hybridV2",
       "snippet": "fun i => if i.val = 0 then 1 / Real.sqrt 2 else if i.val = 1 then -(1 / Real.sqrt 2) else 0",
@@ -51,7 +52,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 64,
+      "line": 66,
       "kind": "junk_value_api",
       "declaration": "ThreeVectorRademacher.hybridV2",
       "api": "Real.sqrt",
@@ -66,7 +67,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 134,
+      "line": 136,
       "kind": "division_operator",
       "declaration": "ThreeVectorRademacher.non_rademacher_symmetric_obstruction",
       "snippet": "(∀ j : Fin 3, ((1 : ℝ) / 6) * ∑ ω : Fin 6, Z ω j = 0) ∧",
@@ -81,7 +82,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 136,
+      "line": 138,
       "kind": "junk_value_api",
       "declaration": "ThreeVectorRademacher.non_rademacher_symmetric_obstruction",
       "api": "Real.sqrt",
@@ -96,7 +97,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 55,
+      "line": 57,
       "kind": "division_operator",
       "declaration": "ThreeVectorRademacher.radHinge",
       "snippet": "(1 / (2 : ℝ) ^ n) *",
@@ -111,7 +112,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 56,
+      "line": 58,
       "kind": "junk_value_api",
       "declaration": "ThreeVectorRademacher.radHinge",
       "api": "Real.sqrt",
@@ -126,7 +127,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 56,
+      "line": 58,
       "kind": "nat_truncating_sub",
       "declaration": "ThreeVectorRademacher.radHinge",
       "snippet": "∑ ε : Fin n → Bool, max ((∑ i : Fin n, sign (ε i) * v i) - (2 - Real.sqrt 2)) 0",
@@ -137,7 +138,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 47,
+      "line": 49,
       "kind": "division_operator",
       "declaration": "ThreeVectorRademacher.radMaxThree",
       "snippet": "(1 / (2 : ℝ) ^ n) *",
@@ -152,7 +153,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 83,
+      "line": 85,
       "kind": "division_operator",
       "declaration": "ThreeVectorRademacher.rademacher_hinge_le",
       "snippet": "radHinge v ≤ (Real.sqrt 2 - 1) / 2",
@@ -167,7 +168,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 83,
+      "line": 85,
       "kind": "junk_value_api",
       "declaration": "ThreeVectorRademacher.rademacher_hinge_le",
       "api": "Real.sqrt",
@@ -182,7 +183,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 83,
+      "line": 85,
       "kind": "nat_truncating_sub",
       "declaration": "ThreeVectorRademacher.rademacher_hinge_le",
       "snippet": "radHinge v ≤ (Real.sqrt 2 - 1) / 2",
@@ -193,7 +194,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 76,
+      "line": 78,
       "kind": "division_operator",
       "declaration": "ThreeVectorRademacher.rademacher_max_three_le",
       "snippet": "radMaxThree v₁ v₂ v₃ ≤ (1 + Real.sqrt 2) / 2",
@@ -208,7 +209,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 76,
+      "line": 78,
       "kind": "junk_value_api",
       "declaration": "ThreeVectorRademacher.rademacher_max_three_le",
       "api": "Real.sqrt",
@@ -223,7 +224,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 107,
+      "line": 109,
       "kind": "division_operator",
       "declaration": "ThreeVectorRademacher.rademacher_max_three_n2_exact",
       "snippet": "radMaxThree v₁ v₂ v₃ ≤ (1 + Real.sqrt 2) / 2",
@@ -238,7 +239,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 107,
+      "line": 109,
       "kind": "junk_value_api",
       "declaration": "ThreeVectorRademacher.rademacher_max_three_n2_exact",
       "api": "Real.sqrt",
@@ -253,7 +254,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 91,
+      "line": 93,
       "kind": "division_operator",
       "declaration": "ThreeVectorRademacher.rademacher_max_three_sharp_all_n",
       "snippet": "radMaxThree v₁ v₂ v₃ = (1 + Real.sqrt 2) / 2",
@@ -268,7 +269,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 91,
+      "line": 93,
       "kind": "junk_value_api",
       "declaration": "ThreeVectorRademacher.rademacher_max_three_sharp_all_n",
       "api": "Real.sqrt",
@@ -283,7 +284,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 100,
+      "line": 102,
       "kind": "division_operator",
       "declaration": "ThreeVectorRademacher.rademacher_max_three_sharp_hybrid",
       "snippet": "radMaxThree (hybridV1 n) (hybridV2 n) (hybridV3 n) = (1 + Real.sqrt 2) / 2",
@@ -298,7 +299,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 100,
+      "line": 102,
       "kind": "junk_value_api",
       "declaration": "ThreeVectorRademacher.rademacher_max_three_sharp_hybrid",
       "api": "Real.sqrt",
@@ -313,7 +314,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 116,
+      "line": 118,
       "kind": "division_operator",
       "declaration": "ThreeVectorRademacher.strict_necessity_unit_ball",
       "snippet": "(hR : (1 + Real.sqrt 2) / 2 < R) :",
@@ -328,7 +329,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 116,
+      "line": 118,
       "kind": "junk_value_api",
       "declaration": "ThreeVectorRademacher.strict_necessity_unit_ball",
       "api": "Real.sqrt",
@@ -359,239 +360,6 @@
     },
     "errors": []
   },
-  "target": "ThreeVectorRademacher",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "ThreeVectorRademacher/Sanity.lean",
-  "source_files": 5,
-  "sources_sha256": "53132180d94350091da002a792a63fd7be3cc0463d6e8ce9940b66cd6ed56f10",
-  "per_file_sha256": {
-    "ThreeVectorRademacher.lean": "06d63b6ca8e42b7960528919a57eb6d7e10c685b35f8f270609e26432b76d33c",
-    "ThreeVectorRademacher/Basic.lean": "79a9679797bf668262b7b21eb24638021f43e88a52522ed2b7aa616d9d5f7829",
-    "ThreeVectorRademacher/Defs.lean": "f6782b3db004ef3d3998b3b6102b4e8aaa13ed1987ce75dcd9f57036cc571c17",
-    "ThreeVectorRademacher/Sanity.lean": "23f93a21cafccf3bea0c840bb0c84408e08b232aef8a1ff08ac8c474bd4dcb2e",
-    "ThreeVectorRademacher/Verify.lean": "d6c569c1eec1eb34b13c73ac5ff5325029873d7818e5a1c79f957161a8798b54"
-  },
-  "inputs_sha256": {
-    "ThreeVectorRademacher/Verify.lean": "d6c569c1eec1eb34b13c73ac5ff5325029873d7818e5a1c79f957161a8798b54",
-    "ThreeVectorRademacher.lean": "06d63b6ca8e42b7960528919a57eb6d7e10c685b35f8f270609e26432b76d33c",
-    "ThreeVectorRademacher/Basic.lean": "79a9679797bf668262b7b21eb24638021f43e88a52522ed2b7aa616d9d5f7829",
-    "ThreeVectorRademacher/Defs.lean": "f6782b3db004ef3d3998b3b6102b4e8aaa13ed1987ce75dcd9f57036cc571c17",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "0890cdb36e260fd88245a84b1c022e4acf8892cdb761e393dd68e57328ced5c8"
-  },
-  "per_file_code_signatures": {
-    "ThreeVectorRademacher.lean": {
-      "code_sha256": "807055fb935a276d74144bba10aa21d06b981f31ed386d52687b672a8c8d2655",
-      "code_lines": 3,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "ThreeVectorRademacher/Basic.lean": {
-      "code_sha256": "06f02deba8ad0d46c8be76817a7a3141a0cbf42c4de2945b19b1235bc97d7b80",
-      "code_lines": 906,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          8,
-          false,
-          "mod_doc"
-        ],
-        [
-          61,
-          false,
-          "mod_doc"
-        ],
-        [
-          194,
-          false,
-          "mod_doc"
-        ],
-        [
-          420,
-          false,
-          "mod_doc"
-        ],
-        [
-          557,
-          false,
-          "decl_doc"
-        ],
-        [
-          565,
-          false,
-          "decl_doc"
-        ],
-        [
-          577,
-          false,
-          "mod_doc"
-        ],
-        [
-          656,
-          false,
-          "decl_doc"
-        ],
-        [
-          707,
-          false,
-          "decl_doc"
-        ],
-        [
-          741,
-          false,
-          "decl_doc"
-        ],
-        [
-          810,
-          false,
-          "decl_doc"
-        ],
-        [
-          861,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "ThreeVectorRademacher/Defs.lean": {
-      "code_sha256": "77343df1b1f767bce4f6745f57039a15a77608b062bc21286caef09c96180568",
-      "code_lines": 24,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          17,
-          false,
-          "decl_doc"
-        ],
-        [
-          19,
-          false,
-          "decl_doc"
-        ],
-        [
-          21,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "ThreeVectorRademacher/Sanity.lean": {
-      "code_sha256": "05537515d765ce15ce852aecd0f68e15f89fe878fe04ea3e3f84b5f9ace1a130",
-      "code_lines": 95,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          71,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "ThreeVectorRademacher/Verify.lean": {
-      "code_sha256": "6c94f5f353ccd7d262ac660a542b2c1da43064f64e98ab4de2c306e163fde183",
-      "code_lines": 30,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "0890cdb36e260fd88245a84b1c022e4acf8892cdb761e393dd68e57328ced5c8",
-    "lakefile.toml": "fc2dd907d9c87f04a2d32bd6fac6123c3e3e051134a32a51ab539b635d40a1ba"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "ThreeVectorRademacher.Sanity.hybridV1_pos",
-      "ThreeVectorRademacher.Sanity.hybridV2_pos",
-      "ThreeVectorRademacher.Sanity.sign_neg",
-      "ThreeVectorRademacher.Sanity.hybridV3_pos",
-      "ThreeVectorRademacher.Sanity.rademacher_hinge_le_nonvacuous",
-      "ThreeVectorRademacher.Sanity.hybridV3_neg",
-      "ThreeVectorRademacher.Sanity.sign_pos",
-      "ThreeVectorRademacher.Sanity.radMaxThree_pos",
-      "ThreeVectorRademacher.Sanity.radHinge_neg",
-      "ThreeVectorRademacher.Sanity.radMaxThree_neg",
-      "ThreeVectorRademacher.Sanity.hybridV2_neg",
-      "ThreeVectorRademacher.Sanity.rademacher_max_three_sharp_hybrid_nonvacuous",
-      "ThreeVectorRademacher.Sanity.rademacher_max_three_le_nonvacuous",
-      "ThreeVectorRademacher.Sanity.isUnitBall_neg",
-      "ThreeVectorRademacher.Sanity.rademacher_max_three_n2_exact_nonvacuous",
-      "ThreeVectorRademacher.Sanity.hybridV1_neg",
-      "ThreeVectorRademacher.Sanity.radHinge_pos",
-      "ThreeVectorRademacher.Sanity.rademacher_max_three_sharp_all_n_nonvacuous",
-      "ThreeVectorRademacher.Sanity.strict_necessity_unit_ball_nonvacuous",
-      "ThreeVectorRademacher.Sanity.isUnitBall_pos"
-    ],
-    "nonvacuous_witnesses": 6,
-    "positive_tests": 7,
-    "negative_tests": 7,
-    "errors": []
-  },
-  "declarations_verified": 14,
-  "axioms_stdout_sha256": "758f24f3f915f0cd67f6992e6c7c0006fdd4c5dd3adccb063ddebe0770c6fd15",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -613,9 +381,10 @@
     "verify_axiom_queries_count": 14,
     "trusted_definition_surface": [],
     "custom_definition_count": 0,
-    "spec_comparator_checked": 14,
+    "spec_comparator_checked": 15,
     "spec_comparator_theorems_checked": 7,
-    "spec_comparator_definitions_checked": 7,
+    "spec_comparator_definitions_checked": 8,
+    "spec_helpers_compared": [],
     "spec_mismatches": []
   },
   "kernel_fidelity": {
@@ -1222,5 +991,235 @@
       ]
     }
   },
-  "axioms_out": "ThreeVectorRademacher/axioms.out"
+  "target": "ThreeVectorRademacher",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "ThreeVectorRademacher/Sanity.lean",
+  "source_files": 5,
+  "sources_sha256": "0cc7f4dff70b84a95bfb0f1587105f40cd12bfbb5098f967a184d6adbaa99fd0",
+  "per_file_sha256": {
+    "ThreeVectorRademacher.lean": "06d63b6ca8e42b7960528919a57eb6d7e10c685b35f8f270609e26432b76d33c",
+    "ThreeVectorRademacher/Basic.lean": "a97e7eb27a5350b8a68e6c2efda8e56ce96d6e775ac539a91302a8afa5222962",
+    "ThreeVectorRademacher/Defs.lean": "f6782b3db004ef3d3998b3b6102b4e8aaa13ed1987ce75dcd9f57036cc571c17",
+    "ThreeVectorRademacher/Sanity.lean": "8da7800dcfc51b204169a90321a119cb3b6e4f088f3e6e20f1407c54b074333a",
+    "ThreeVectorRademacher/Verify.lean": "d6c569c1eec1eb34b13c73ac5ff5325029873d7818e5a1c79f957161a8798b54"
+  },
+  "inputs_sha256": {
+    "ThreeVectorRademacher/Verify.lean": "d6c569c1eec1eb34b13c73ac5ff5325029873d7818e5a1c79f957161a8798b54",
+    "ThreeVectorRademacher.lean": "06d63b6ca8e42b7960528919a57eb6d7e10c685b35f8f270609e26432b76d33c",
+    "ThreeVectorRademacher/Basic.lean": "a97e7eb27a5350b8a68e6c2efda8e56ce96d6e775ac539a91302a8afa5222962",
+    "ThreeVectorRademacher/Defs.lean": "f6782b3db004ef3d3998b3b6102b4e8aaa13ed1987ce75dcd9f57036cc571c17",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "0890cdb36e260fd88245a84b1c022e4acf8892cdb761e393dd68e57328ced5c8"
+  },
+  "per_file_code_signatures": {
+    "ThreeVectorRademacher.lean": {
+      "code_sha256": "807055fb935a276d74144bba10aa21d06b981f31ed386d52687b672a8c8d2655",
+      "code_lines": 3,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ThreeVectorRademacher/Basic.lean": {
+      "code_sha256": "7828726ebea2e20b9f5ef100e9264ab66aeb555dc82ec3781560ee7181e1ac2b",
+      "code_lines": 917,
+      "doc_slots": [
+        [
+          17,
+          false,
+          "mod_doc"
+        ],
+        [
+          19,
+          false,
+          "mod_doc"
+        ],
+        [
+          72,
+          false,
+          "mod_doc"
+        ],
+        [
+          205,
+          false,
+          "mod_doc"
+        ],
+        [
+          431,
+          false,
+          "mod_doc"
+        ],
+        [
+          568,
+          false,
+          "decl_doc"
+        ],
+        [
+          576,
+          false,
+          "decl_doc"
+        ],
+        [
+          588,
+          false,
+          "mod_doc"
+        ],
+        [
+          667,
+          false,
+          "decl_doc"
+        ],
+        [
+          718,
+          false,
+          "decl_doc"
+        ],
+        [
+          752,
+          false,
+          "decl_doc"
+        ],
+        [
+          821,
+          false,
+          "decl_doc"
+        ],
+        [
+          872,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ThreeVectorRademacher/Defs.lean": {
+      "code_sha256": "77343df1b1f767bce4f6745f57039a15a77608b062bc21286caef09c96180568",
+      "code_lines": 24,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ThreeVectorRademacher/Sanity.lean": {
+      "code_sha256": "d61ecced92f4c58cc0c40f60bdc3e03ca3ef77c17da8b073d9047b3c49078479",
+      "code_lines": 97,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          73,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ThreeVectorRademacher/Verify.lean": {
+      "code_sha256": "6c94f5f353ccd7d262ac660a542b2c1da43064f64e98ab4de2c306e163fde183",
+      "code_lines": 30,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "0890cdb36e260fd88245a84b1c022e4acf8892cdb761e393dd68e57328ced5c8",
+    "lakefile.toml": "fc2dd907d9c87f04a2d32bd6fac6123c3e3e051134a32a51ab539b635d40a1ba"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "ThreeVectorRademacher.Sanity.hybridV1_pos",
+      "ThreeVectorRademacher.Sanity.hybridV2_pos",
+      "ThreeVectorRademacher.Sanity.sign_neg",
+      "ThreeVectorRademacher.Sanity.hybridV3_pos",
+      "ThreeVectorRademacher.Sanity.rademacher_hinge_le_nonvacuous",
+      "ThreeVectorRademacher.Sanity.hybridV3_neg",
+      "ThreeVectorRademacher.Sanity.sign_pos",
+      "ThreeVectorRademacher.Sanity.radMaxThree_pos",
+      "ThreeVectorRademacher.Sanity.radHinge_neg",
+      "ThreeVectorRademacher.Sanity.radMaxThree_neg",
+      "ThreeVectorRademacher.Sanity.hybridV2_neg",
+      "ThreeVectorRademacher.Sanity.rademacher_max_three_sharp_hybrid_nonvacuous",
+      "ThreeVectorRademacher.Sanity.rademacher_max_three_le_nonvacuous",
+      "ThreeVectorRademacher.Sanity.isUnitBall_neg",
+      "ThreeVectorRademacher.Sanity.rademacher_max_three_n2_exact_nonvacuous",
+      "ThreeVectorRademacher.Sanity.hybridV1_neg",
+      "ThreeVectorRademacher.Sanity.radHinge_pos",
+      "ThreeVectorRademacher.Sanity.rademacher_max_three_sharp_all_n_nonvacuous",
+      "ThreeVectorRademacher.Sanity.strict_necessity_unit_ball_nonvacuous",
+      "ThreeVectorRademacher.Sanity.isUnitBall_pos"
+    ],
+    "nonvacuous_witnesses": 6,
+    "positive_tests": 7,
+    "negative_tests": 7,
+    "errors": []
+  }
 }

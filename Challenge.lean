@@ -17,7 +17,9 @@ Standalone Palomar Comparator specification (`comparator.json`) for
 (`sign`, `IsUnitBall`, `radMaxThree`, `radHinge`, and the named sharpness
 witness `hybridV1`, `hybridV2`, `hybridV3`) and all 7 compared
 theorem statements (the sharp `(1 + √2) / 2` three-vector Rademacher
-bound, the sharp single-vector shifted-hinge theorem `radHinge v ≤ (√2 - 1) / 2`,
+bound for three vectors in the closed Euclidean unit ball of `ℝⁿ` for `n ≥ 1`,
+the sharp shifted-hinge bound `radHinge v ≤ (√2 - 1) / 2` for every natural
+number `n` and every `v : Fin n → ℝ` satisfying `IsUnitBall v`,
 universal exact attainment for all `n ≥ 2` (existentially and by the named
 witness), direct dimension-`2` exactness,
 failure of the bound for every `n ≥ 1` and radius `R > (1 + √2) / 2`, and a

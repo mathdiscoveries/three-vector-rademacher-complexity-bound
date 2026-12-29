@@ -8,7 +8,7 @@
     }
   ],
   "license": "Apache-2.0",
-  "description": "Standalone pure-kernel Lean 4 + Mathlib formalization proving 4 main results and 3 supporting compared results (7 compared theorems total): the three-vector finite-class Rademacher complexity bound E[max(<eps, v_1>, <eps, v_2>, <eps, v_3>)] <= (1 + sqrt(2))/2 over the closed Euclidean unit ball in R^n (n >= 1), the single-vector shifted-hinge theorem E[(<eps, v> - (2 - sqrt(2)))_+] <= (sqrt(2) - 1)/2 for every v in that ball, universal attainment for all n >= 2 (existentially and at the named hybrid witness), a 6-state equiprobable mean-zero unit-variance triple achieving expected maximum sqrt(3/2) > (1 + sqrt(2))/2 (joint sign symmetry holds for the concrete proof witness rather than as an explicit conjunct of the compared existential statement), a direct n = 2 pigeonhole proof, and a sufficient radius counterexample for every n >= 1 and R > (1 + sqrt(2))/2. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "description": "Standalone pure-kernel Lean 4 + Mathlib formalization proving 3 main results and 4 supporting compared results (7 compared theorems total): the three-vector finite-class Rademacher complexity bound E[max(<eps, v_1>, <eps, v_2>, <eps, v_3>)] <= (1 + sqrt(2))/2 over the closed Euclidean unit ball in R^n (n >= 1), the single-vector shifted-hinge theorem E[(<eps, v> - (2 - sqrt(2)))_+] <= (sqrt(2) - 1)/2 for every v in that ball, and universal attainment for all n >= 2 (existentially, and at the named hybrid witness as a supporting result); further supporting results are a 6-state equiprobable mean-zero unit-variance triple achieving expected maximum sqrt(3/2) > (1 + sqrt(2))/2 (joint sign symmetry holds for the concrete proof witness rather than as an explicit conjunct of the compared existential statement), a direct n = 2 pigeonhole proof, and a sufficient radius counterexample for every n >= 1 and R > (1 + sqrt(2))/2. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
   "keywords": [
     "Lean 4",
     "Mathlib",
@@ -29,6 +29,21 @@
       "identifier": "https://mathdiscoveries.org/results/three-vector-rademacher-complexity-bound",
       "relation": "isSupplementTo",
       "resource_type": "other"
+    },
+    {
+      "identifier": "https://doi.org/10.1137/0138014",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1080/02331888.2015.1074234",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.24548728",
+      "relation": "references",
+      "resource_type": "publication-preprint"
     },
     {
       "identifier": "https://doi.org/10.5802/afst.961",
@@ -84,6 +99,11 @@
       "identifier": "https://arxiv.org/abs/2610.07526",
       "relation": "references",
       "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1214/aoms/1177696897",
+      "relation": "references",
+      "resource_type": "publication-article"
     }
   ]
 }
