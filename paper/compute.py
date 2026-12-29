@@ -1,5 +1,12 @@
-"""Hermetic exact and interval numerical verification script for
-three-vector-rademacher-complexity-bound."""
+"""Numerical checks for three-vector-rademacher-complexity-bound.
+
+Most checks use exact rational numbers, exact numbers of Q(sqrt(2)) or
+rational intervals. Some use floating point with a tolerance, also where
+the name of a check says "exact": `hybrid_n2_exact`, `hybrid_n4_exact` and
+the tightness test of the middle band compare within 1e-14, and
+`psi_affine_max_exact` is exact on a finite grid at two rational thresholds
+and compares within 1e-15 at 2 - sqrt(2). Needs Python 3.10 or later.
+"""
 
 # Standard Library
 from fractions import Fraction
@@ -159,7 +166,7 @@ def rad_hinge(v: list[float]) -> float:
 
 
 def check_psi_affine_max() -> bool:
-    """Verify psi_a(y) equals the max of its six affine pieces on a dense grid."""
+    """Verify psi_a(y) equals the max of its six affine pieces on a finite grid."""
     t_candidates = [
         Fraction(2) - SQRT2_PAPER_HI,
         Fraction(2) - SQRT2_PAPER_LO,
@@ -185,7 +192,7 @@ def check_psi_affine_max() -> bool:
                 )
                 if psi != pieces:
                     return False
-    # Also check floating-point at exact t* = 2 - sqrt(2):
+    # Also check in floating point at t* = 2 - sqrt(2):
     t_f = 2.0 - math.sqrt(2.0)
     for ai in range(0, 21):
         a_f = ai / 20.0
@@ -286,7 +293,7 @@ def check_low_band() -> tuple[bool, bool, bool]:
 
 
 def check_mid_band() -> tuple[bool, bool]:
-    """Verify middle-band [61/100, 21/25] inequalities and exact tightness at 1/sqrt(2)."""
+    """Verify middle-band [61/100, 21/25] inequalities, and tightness at 1/sqrt(2) in floating point."""
     s_iv = Interval(SQRT2_LO, SQRT2_HI)
     a0, a1 = Fraction(61, 100), Fraction(21, 25)
     n_cells = 200
@@ -308,7 +315,7 @@ def check_mid_band() -> tuple[bool, bool]:
         if min(f0.lo, f1.lo, f3.lo) <= 0:
             interval_ok = False
             break
-    # Exact tightness at a = 1/sqrt(2), r = 1/sqrt(2), B = sqrt(2)/8, A = (7*sqrt(2) - 8)/16:
+    # Tightness within 1e-14 at a = 1/sqrt(2), r = 1/sqrt(2), B = sqrt(2)/8, A = (7*sqrt(2) - 8)/16:
     a_t = 1.0 / math.sqrt(2.0)
     r_t = math.sqrt(1.0 - a_t * a_t)
     t_f = 2.0 - math.sqrt(2.0)
