@@ -1,4 +1,4 @@
-# Sharp (1 + sqrt(2))/2 Three-Vector Finite-Class Rademacher Complexity Bound
+# Sharp (1 + sqrt(2))/2 three-vector finite-class Rademacher complexity bound
 
 Lean 4 + Mathlib formalization packaged for the Palomar Registry.
 

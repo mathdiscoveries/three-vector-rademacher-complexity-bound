@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Sharp (1 + sqrt(2))/2 Three-Vector Finite-Class Rademacher Complexity Bound"
+  name: "Sharp (1 + sqrt(2))/2 three-vector finite-class Rademacher complexity bound"
   description: >-
     This Lean 4 + Mathlib formalization proves 7 compared theorems unconditionally
     in pure kernel — 3 main results and 4 supporting results. The 3 main results
@@ -29,7 +29,7 @@ classification:
   msc2020: ["60E15", "60G50", "68Q32"]
 
 sources:
-  - title: "Sharp (1 + sqrt(2))/2 Three-Vector Finite-Class Rademacher Complexity Bound"
+  - title: "Sharp (1 + sqrt(2))/2 three-vector finite-class Rademacher complexity bound"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25155317"
