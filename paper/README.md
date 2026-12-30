@@ -7,14 +7,11 @@ These are the programs of the paper, with the files they read and write. The Lea
 | `paper/compute.py` | Numerical checks for three-vector-rademacher-complexity-bound. | Sections 1, 5, 6 | 1 s |
 | `paper/ouropen_emit.py` | Record computed values for the paper. | not named in the text | used by `compute.py` |
 
-## What rests on a program
-
-The paper's list of its claims ties no statement to a program.
-
 ## How to run
 
-Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte.
-The timed runs used Python 3.11.15.
+Start Python programs with `python3` from the directory containing the program.
+The timed programs ran in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte.
+The timed runs used Python 3.11.2.
 The Python import scan found no third-party imports.
 
 ## Copies with changes
@@ -23,7 +20,7 @@ Programs supplied with changes:
 
 - `compute.py`: a copy; comments say which checks use floating point with a tolerance and which Python is needed; no line of code differs. SHA-256 of the original: `24ab1fa103a88f9b07db0af25503d035c40f66da24b8b1ffa429efbd070de609`; of this copy: `862a7b0554b00424a388f4cc3dd8bfa20c490ba082db707e72a5473df992e7da`.
 
-These files belong to the edition 2026-12-28-v6 of the paper.
+These files belong to the edition 2026-12-30-v7 of the paper.
 
 ## Checksums
 
